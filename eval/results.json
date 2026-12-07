@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-07T19:21:02Z",
+  "llm_mode": "mock",
+  "model": "mock-extractive-v1",
+  "judge": false,
+  "reports": 40,
+  "reports_without_activity": 0,
+  "weeks": [
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30"
+  ],
+  "sentences": 155,
+  "backed_sentences": 155,
+  "backed_share_pct": 100.0,
+  "status_counts": {
+    "supported": 155
+  },
+  "per_team_backed_pct": {
+    "growth": 100.0,
+    "mobile": 100.0,
+    "payments": 100.0,
+    "platform": 100.0
+  },
+  "avg_sentences_per_report": 3.88,
+  "avg_prompt_tokens_estimate": 454,
+  "llm_calls": {
+    "cache_hits": 40,
+    "cache_misses": 0
+  },
+  "paid_tokens_this_run": {
+    "input": 0,
+    "output": 0,
+    "cost_usd": 0.0
+  },
+  "verifier_sensitivity": {
+    "applied": {
+      "drop_citations": 155,
+      "foreign_citation": 155,
+      "swap_title": 155,
+      "fabricated_metric": 155,
+      "wrong_person": 128,
+      "wrong_action": 70,
+      "overcount": 55
+    },
+    "caught": {
+      "drop_citations": 155,
+      "foreign_citation": 155,
+      "swap_title": 155,
+      "fabricated_metric": 155,
+      "wrong_person": 128,
+      "wrong_action": 70,
+      "overcount": 55
+    },
+    "detection_rate_pct": {
+      "drop_citations": 100.0,
+      "foreign_citation": 100.0,
+      "swap_title": 100.0,
+      "fabricated_metric": 100.0,
+      "wrong_person": 100.0,
+      "wrong_action": 100.0,
+      "overcount": 100.0
+    },
+    "overall_detection_rate_pct": 100.0
+  },
+  "flagged_examples": [],
+  "labeled_verifier_check": {
+    "sentences": 44,
+    "labeled_supported": 25,
+    "labeled_unsupported": 19,
+    "unsupported_caught_pct": 89.5,
+    "supported_wrongly_flagged_pct": 0.0,
+    "precision_of_backed_pct": 92.6,
+    "accuracy_pct": 95.5,
+    "mistakes": [
+      {
+        "text": "The team completed the Observability Revamp milestone.",
+        "label": "unsupported",
+        "predicted": "supported",
+        "note": "overclaim: one bug closed, milestone still open",
+        "reasons": []
+      },
+      {
+        "text": "Offline Mode is now complete.",
+        "label": "unsupported",
+        "predicted": "supported",
+        "note": "overclaim",
+        "reasons": []
+      }
+    ]
+  }
+}

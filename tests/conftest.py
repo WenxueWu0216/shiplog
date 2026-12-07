@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def settings(tmp_path_factory) -> Settings:
     cache = tmp_path_factory.mktemp("llm-cache")
     return Settings(
-        database_url=os.getenv("TEST_DATABASE_URL", "sqlite:///:memory:"),
+        database_url=os.getenv("TEST_DATABASE_URL") or "sqlite:///:memory:",
         llm_mode="mock",
         cache_dir=cache,
         source="fixtures",

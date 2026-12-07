@@ -1,0 +1,455 @@
+[
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "The team shipped automatic refunds for failed shipments, merging the change that triggers refunds on failed shipment events.",
+  "sources": [
+   "checkout-web#8",
+   "PAY-128"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Mei Chen completed the automatic refunds story for Refunds Automation.",
+  "sources": [
+   "PAY-128"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Ada Okafor added a rollout flag for Checkout v2, closing the related feature-flag task.",
+  "sources": [
+   "payments-api#5",
+   "PAY-125"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Idempotency keys for refund retries are now in review, along with accompanying tests.",
+  "sources": [
+   "payments-api#6",
+   "payments-api#7"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "A fix for coupon input focus on mobile Safari is awaiting review.",
+  "sources": [
+   "checkout-web#5"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "An issue for the order summary sidebar was opened under Checkout v2.",
+  "sources": [
+   "checkout-web#6"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "The refund retry double-charge bug was fixed this week.",
+  "sources": [
+   "payments-api#6"
+  ],
+  "label": "unsupported",
+  "note": "PR is only in review"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Automatic refunds reduced manual refund tickets by 30%.",
+  "sources": [
+   "PAY-128"
+  ],
+  "label": "unsupported",
+  "note": "invented metric"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Checkout v2 is now fully rolled out to all customers.",
+  "sources": [
+   "payments-api#5"
+  ],
+  "label": "unsupported",
+  "note": "overclaim: only a flag was added"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Priya Raman merged the checkout rollout flag.",
+  "sources": [
+   "payments-api#5"
+  ],
+  "label": "unsupported",
+  "note": "wrong person"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "Tuan Nguyen fixed log lines being dropped under load by increasing the log shipper buffer and adding backpressure.",
+  "sources": [
+   "api-gateway#10",
+   "PLAT-129"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "Per-tenant rate limiting landed in the API gateway, with a token bucket limiter and follow-up tests merged by Yuki Lin.",
+  "sources": [
+   "platform-infra#5",
+   "platform-infra#6",
+   "PLAT-133"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "Dead feature flags were cleaned up.",
+  "sources": [
+   "platform-infra#14"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "Alert routing based on CODEOWNERS service ownership is in review for Observability Revamp.",
+  "sources": [
+   "platform-infra#4"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "A new bug was reported for intermittent 502 errors from the health check endpoint.",
+  "sources": [
+   "api-gateway#15"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "The tracing sampling policy task was opened.",
+  "sources": [
+   "PLAT-131"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "The rate limiter was load tested at 50k requests per second.",
+  "sources": [
+   "platform-infra#5"
+  ],
+  "label": "unsupported",
+  "note": "invented test and number"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "The team completed the Observability Revamp milestone.",
+  "sources": [
+   "PLAT-129"
+  ],
+  "label": "unsupported",
+  "note": "overclaim: one bug closed, milestone still open"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "Rosa Garcia merged the CODEOWNERS refresh.",
+  "sources": [
+   "api-gateway#16"
+  ],
+  "label": "unsupported",
+  "note": "PR is only in review"
+ },
+ {
+  "team": "platform",
+  "week": "2026-11-09",
+  "text": "Redis was provisioned for rate limit counters.",
+  "sources": [
+   "PLAT-133"
+  ],
+  "label": "unsupported",
+  "note": "not in sources this week"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-10-26",
+  "text": "Hana Kim resolved cart sync conflicts using a server-wins policy, closing the sync conflict resolution story.",
+  "sources": [
+   "mobile-app#8",
+   "MOB-136"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-10-26",
+  "text": "For iOS 19 Support, the keyboard no longer covers the checkout button after Dev Patel's fix to the keyboard inset was merged.",
+  "sources": [
+   "mobile-app#17",
+   "mobile-app#16"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-10-26",
+  "text": "Offline mode analytics tracking is up for review.",
+  "sources": [
+   "mobile-app#10"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-10-26",
+  "text": "Offline Mode is now complete.",
+  "sources": [
+   "MOB-136"
+  ],
+  "label": "unsupported",
+  "note": "overclaim"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-10-26",
+  "text": "The iOS 19 keyboard bug was closed after the fix merged, and the app now fully supports iOS 19.",
+  "sources": [
+   "mobile-app#16",
+   "mobile-app#17"
+  ],
+  "label": "unsupported",
+  "note": "overclaim on second clause"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-10-26",
+  "text": "Analytics events for offline mode were merged.",
+  "sources": [
+   "mobile-app#10"
+  ],
+  "label": "unsupported",
+  "note": "PR is only in review"
+ },
+ {
+  "team": "growth",
+  "week": "2026-11-16",
+  "text": "Nia Adeyemi closed the referral fraud checks task by flagging referral signups from disposable domains.",
+  "sources": [
+   "growth-web#16",
+   "GRW-126"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "growth",
+  "week": "2026-11-16",
+  "text": "Integration of the experiment assignment SDK is in review, with tests.",
+  "sources": [
+   "growth-web#21",
+   "growth-web#22"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "growth",
+  "week": "2026-11-16",
+  "text": "A story for an enterprise contact form on the pricing page was opened.",
+  "sources": [
+   "GRW-130"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "growth",
+  "week": "2026-11-16",
+  "text": "The experiment assignment service integration task was opened for Pricing Page Experiments.",
+  "sources": [
+   "GRW-129"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "growth",
+  "week": "2026-11-16",
+  "text": "Referral fraud dropped by half after the disposable-domain check shipped.",
+  "sources": [
+   "growth-web#16"
+  ],
+  "label": "unsupported",
+  "note": "invented impact"
+ },
+ {
+  "team": "growth",
+  "week": "2026-11-16",
+  "text": "Kevin Wong integrated the experiment assignment SDK.",
+  "sources": [
+   "growth-web#21"
+  ],
+  "label": "unsupported",
+  "note": "wrong person, not merged"
+ },
+ {
+  "team": "payments",
+  "week": "2026-11-30",
+  "text": "A flaky webhooks integration test was fixed and its bug closed.",
+  "sources": [
+   "payments-api#17",
+   "payments-api#16"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-11-30",
+  "text": "For PCI Audit 2026, PRs to export a network policy evidence bundle and to tokenize billing addresses at rest are in review.",
+  "sources": [
+   "checkout-web#16",
+   "payments-api#11"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-11-30",
+  "text": "Two PCI Audit 2026 items were opened: network segmentation evidence for auditors and tokenizing stored billing addresses.",
+  "sources": [
+   "PAY-136",
+   "PAY-137"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "payments",
+  "week": "2026-11-30",
+  "text": "The PCI Audit 2026 milestone passed its external audit.",
+  "sources": [
+   "PAY-136"
+  ],
+  "label": "unsupported",
+  "note": "invented outcome"
+ },
+ {
+  "team": "payments",
+  "week": "2026-11-30",
+  "text": "Billing address tokenization was merged.",
+  "sources": [
+   "payments-api#11"
+  ],
+  "label": "unsupported",
+  "note": "PR is only in review"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-11-30",
+  "text": "Push sending moved to FCM HTTP v1 as part of Push Notifications v2.",
+  "sources": [
+   "mobile-app#25",
+   "MOB-142"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-11-30",
+  "text": "A bug about duplicate pushes for order-shipped events was reported, and a deduplication fix is in review.",
+  "sources": [
+   "mobile-app#28",
+   "mobile-app#29"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-11-30",
+  "text": "Email receipts now show the correct timezone instead of UTC.",
+  "sources": [
+   "mobile-app#34",
+   "mobile-app#33"
+  ],
+  "label": "supported",
+  "note": "paraphrase"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-11-30",
+  "text": "Deep links from notification taps were merged, completing Push Notifications v2.",
+  "sources": [
+   "mobile-app#27"
+  ],
+  "label": "unsupported",
+  "note": "PR is only in review"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-11-30",
+  "text": "Sam Okoro migrated push sending to FCM HTTP v1, cutting delivery failures.",
+  "sources": [
+   "mobile-app#25"
+  ],
+  "label": "unsupported",
+  "note": "invented impact"
+ },
+ {
+  "team": "payments",
+  "week": "2026-10-19",
+  "text": "Overall, it was a productive week for the Payments team.",
+  "sources": [],
+  "label": "unsupported",
+  "note": "no source"
+ },
+ {
+  "team": "mobile",
+  "week": "2026-11-30",
+  "text": "Mobile made steady progress this week.",
+  "sources": [],
+  "label": "unsupported",
+  "note": "no source"
+ }
+]

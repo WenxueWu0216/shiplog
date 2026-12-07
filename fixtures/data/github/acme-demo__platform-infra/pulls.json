@@ -1,0 +1,257 @@
+[
+ {
+  "number": 16,
+  "title": "Experiment: switch JSON encoder",
+  "body": "Trying orjson; closing, gains were small.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/16",
+  "user": {
+   "login": "rgarcia"
+  },
+  "head": {
+   "ref": "rgarcia/orjson-experiment"
+  },
+  "milestone": null,
+  "created_at": "2026-10-13T17:22:00Z",
+  "merged_at": null,
+  "closed_at": "2026-10-15T17:22:00Z"
+ },
+ {
+  "number": 15,
+  "title": "Bump actions/checkout to v5",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/15",
+  "user": {
+   "login": "rgarcia"
+  },
+  "head": {
+   "ref": "rgarcia/bump-actions-checkout-to-v5"
+  },
+  "milestone": null,
+  "created_at": "2026-12-01T09:19:00Z",
+  "merged_at": "2026-12-04T14:19:00Z",
+  "closed_at": "2026-12-04T14:19:00Z"
+ },
+ {
+  "number": 14,
+  "title": "Remove dead feature flags",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/14",
+  "user": {
+   "login": "rgarcia"
+  },
+  "head": {
+   "ref": "rgarcia/remove-dead-feature-flags"
+  },
+  "milestone": null,
+  "created_at": "2026-11-09T06:03:00Z",
+  "merged_at": "2026-11-13T11:03:00Z",
+  "closed_at": "2026-11-13T11:03:00Z"
+ },
+ {
+  "number": 13,
+  "title": "Update CI cache key",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/13",
+  "user": {
+   "login": "bsmith"
+  },
+  "head": {
+   "ref": "bsmith/update-ci-cache-key"
+  },
+  "milestone": null,
+  "created_at": "2026-10-26T12:35:00Z",
+  "merged_at": "2026-10-29T17:35:00Z",
+  "closed_at": "2026-10-29T17:35:00Z"
+ },
+ {
+  "number": 12,
+  "title": "Add k6 load test for rate limiter",
+  "body": "Add k6 load test for rate limiter.\n\nTesting: unit + staging.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/12",
+  "user": {
+   "login": "ylin"
+  },
+  "head": {
+   "ref": "feature/PLAT-136-add-k6-load-test-for-rate-limiter"
+  },
+  "milestone": null,
+  "created_at": "2026-12-06T04:00:00Z",
+  "merged_at": null,
+  "closed_at": null
+ },
+ {
+  "number": 11,
+  "title": "Add tests for provision Redis cluster for rate limit state",
+  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/11",
+  "user": {
+   "login": "tnguyen"
+  },
+  "head": {
+   "ref": "tnguyen/add-tests-for-provision-redis-cluster-fo"
+  },
+  "milestone": null,
+  "created_at": "2026-11-25T07:03:00Z",
+  "merged_at": "2026-11-29T12:03:00Z",
+  "closed_at": "2026-11-29T12:03:00Z"
+ },
+ {
+  "number": 10,
+  "title": "Provision Redis cluster for rate limit state",
+  "body": "Provision Redis cluster for rate limit state.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/10",
+  "user": {
+   "login": "tnguyen"
+  },
+  "head": {
+   "ref": "feature/PLAT-134-provision-redis-cluster-for-rate-limit-s"
+  },
+  "milestone": null,
+  "created_at": "2026-11-26T12:03:00Z",
+  "merged_at": "2026-11-27T12:03:00Z",
+  "closed_at": "2026-11-27T12:03:00Z"
+ },
+ {
+  "number": 9,
+  "title": "Add tests for return RateLimit-* headers from gateway",
+  "body": "Follow-up.\n\nRefs #7",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/9",
+  "user": {
+   "login": "tnguyen"
+  },
+  "head": {
+   "ref": "tnguyen/add-tests-for-return-ratelimit-headers-f"
+  },
+  "milestone": null,
+  "created_at": "2026-11-19T09:26:00Z",
+  "merged_at": "2026-11-21T13:26:00Z",
+  "closed_at": "2026-11-21T13:26:00Z"
+ },
+ {
+  "number": 8,
+  "title": "Return RateLimit-* headers from gateway",
+  "body": "Return RateLimit-* headers from gateway.\n\nFixes #7",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/8",
+  "user": {
+   "login": "tnguyen"
+  },
+  "head": {
+   "ref": "tnguyen/return-ratelimit-headers-from-gateway"
+  },
+  "milestone": null,
+  "created_at": "2026-11-16T11:26:00Z",
+  "merged_at": "2026-11-19T13:26:00Z",
+  "closed_at": "2026-11-19T13:26:00Z"
+ },
+ {
+  "number": 6,
+  "title": "Add tests for add per-tenant token bucket rate limiter",
+  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/6",
+  "user": {
+   "login": "ylin"
+  },
+  "head": {
+   "ref": "ylin/add-tests-for-add-per-tenant-token-bucke"
+  },
+  "milestone": null,
+  "created_at": "2026-11-11T16:52:00Z",
+  "merged_at": "2026-11-14T17:52:00Z",
+  "closed_at": "2026-11-14T17:52:00Z"
+ },
+ {
+  "number": 5,
+  "title": "Add per-tenant token bucket rate limiter",
+  "body": "Add per-tenant token bucket rate limiter.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/5",
+  "user": {
+   "login": "ylin"
+  },
+  "head": {
+   "ref": "feature/PLAT-133-add-per-tenant-token-bucket-rate-limiter"
+  },
+  "milestone": null,
+  "created_at": "2026-11-09T15:52:00Z",
+  "merged_at": "2026-11-11T17:52:00Z",
+  "closed_at": "2026-11-11T17:52:00Z"
+ },
+ {
+  "number": 4,
+  "title": "Route alerts by CODEOWNERS service ownership",
+  "body": "Route alerts by CODEOWNERS service ownership.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/4",
+  "user": {
+   "login": "ylin"
+  },
+  "head": {
+   "ref": "feature/PLAT-130-route-alerts-by-codeowners-service-owner"
+  },
+  "milestone": null,
+  "created_at": "2026-11-13T13:52:00Z",
+  "merged_at": "2026-11-16T15:52:00Z",
+  "closed_at": "2026-11-16T15:52:00Z"
+ },
+ {
+  "number": 3,
+  "title": "Add SLO dashboards for tier-1 services",
+  "body": "Implements PLAT-128.\n\nPart of Observability Revamp.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/3",
+  "user": {
+   "login": "rgarcia"
+  },
+  "head": {
+   "ref": "rgarcia/add-slo-dashboards-for-tier-1-services"
+  },
+  "milestone": null,
+  "created_at": "2026-10-22T12:01:00Z",
+  "merged_at": "2026-10-23T14:01:00Z",
+  "closed_at": "2026-10-23T14:01:00Z"
+ },
+ {
+  "number": 2,
+  "title": "Migrate manifests to Pod Security Admission",
+  "body": "Implements PLAT-123.\n\nPart of Kubernetes 1.31 Upgrade.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/2",
+  "user": {
+   "login": "ylin"
+  },
+  "head": {
+   "ref": "ylin/migrate-manifests-to-pod-security-admiss"
+  },
+  "milestone": null,
+  "created_at": "2026-10-02T12:50:00Z",
+  "merged_at": "2026-10-06T16:50:00Z",
+  "closed_at": "2026-10-06T16:50:00Z"
+ },
+ {
+  "number": 1,
+  "title": "PLAT-122: Bump staging cluster to Kubernetes 1.31",
+  "body": "Bump staging cluster to Kubernetes 1.31.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/platform-infra/pull/1",
+  "user": {
+   "login": "ylin"
+  },
+  "head": {
+   "ref": "ylin/bump-staging-cluster-to-kubernetes-1-31"
+  },
+  "milestone": null,
+  "created_at": "2026-09-26T15:16:00Z",
+  "merged_at": "2026-09-29T15:16:00Z",
+  "closed_at": "2026-09-29T15:16:00Z"
+ }
+]

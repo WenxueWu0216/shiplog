@@ -1,0 +1,226 @@
+[
+ {
+  "sha": "1b3a953c4dc1d3275aded3ca912eda4100ab68b8",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/1b3a953c4dc1d3275aded3ca912eda4100ab68b8",
+  "commit": {
+   "message": "PLAT-122 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-12-04T09:01:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "0635afef10b99ac9f178d77ff24d04fda24c8407",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/0635afef10b99ac9f178d77ff24d04fda24c8407",
+  "commit": {
+   "message": "Merge pull request #11 from acme-demo/feature/PLAT-131-add-tail-based-sampling-policy-for-trace\n\nAdd tail-based sampling policy for traces",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-11-25T16:23:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "14d5aea4c3bf64e954b133015c396f5e256d1082",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/14d5aea4c3bf64e954b133015c396f5e256d1082",
+  "commit": {
+   "message": "PLAT-133 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "bsmith",
+    "date": "2026-11-25T15:23:00Z"
+   }
+  },
+  "author": {
+   "login": "bsmith"
+  }
+ },
+ {
+  "sha": "df79c9eef755edba5c1a7c01dbb8d36ba2e5c7d7",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/df79c9eef755edba5c1a7c01dbb8d36ba2e5c7d7",
+  "commit": {
+   "message": "Merge pull request #16 from acme-demo/rgarcia/refresh-codeowners\n\nRefresh CODEOWNERS",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-11-17T16:10:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "8189ac459da968f2434b4b949785f4f83554ada8",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/8189ac459da968f2434b4b949785f4f83554ada8",
+  "commit": {
+   "message": "PLAT-130 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "ylin",
+    "date": "2026-11-10T13:32:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "f6da7a638fa624f71fab5884e29aaceaf49c9eba",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/f6da7a638fa624f71fab5884e29aaceaf49c9eba",
+  "commit": {
+   "message": "Merge pull request #10 from acme-demo/tnguyen/increase-log-shipper-buffer-and-add-back\n\nIncrease log shipper buffer and add backpressure",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-09T16:46:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "731bbc4164b0bb142f217e720f650638b5b94af3",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/731bbc4164b0bb142f217e720f650638b5b94af3",
+  "commit": {
+   "message": "Merge pull request #9 from acme-demo/tnguyen/add-tests-for-drop-high-cardinality-http\n\nAdd tests for drop high-cardinality http_path label",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-04T14:00:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "9844f476f2e2054d0e71597aaa50b96fe90fb651",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/9844f476f2e2054d0e71597aaa50b96fe90fb651",
+  "commit": {
+   "message": "Merge pull request #8 from acme-demo/tnguyen/drop-high-cardinality-http-path-label\n\nDrop high-cardinality http_path label",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-02T14:00:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "177a83345d866b346e3bbc975bcb937020e27c17",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/177a83345d866b346e3bbc975bcb937020e27c17",
+  "commit": {
+   "message": "PLAT-123 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-10-29T15:06:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "b991e961f87f4a4d3f3f407226437a8e1f80a4e8",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/b991e961f87f4a4d3f3f407226437a8e1f80a4e8",
+  "commit": {
+   "message": "Merge pull request #14 from acme-demo/ylin/fix-search-results-ignore-archived-filter\n\nFix search results ignore archived filter",
+   "author": {
+    "name": "ylin",
+    "date": "2026-10-27T09:38:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "d8b4c831a5b89b2fb374fab6b8c3a4d2d34d1c0d",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/d8b4c831a5b89b2fb374fab6b8c3a4d2d34d1c0d",
+  "commit": {
+   "message": "Merge pull request #5 from acme-demo/ylin/update-helm-charts-to-autoscaling-v2\n\nPLAT-125: Update Helm charts to autoscaling/v2",
+   "author": {
+    "name": "ylin",
+    "date": "2026-10-26T18:37:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "209342ca05955fb9f7d17ebddf75c883d07884b7",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/209342ca05955fb9f7d17ebddf75c883d07884b7",
+  "commit": {
+   "message": "Merge pull request #4 from acme-demo/rgarcia/add-tests-for-roll-production-node-pools\n\nAdd tests for roll production node pools to Kubernetes 1.31",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-10-23T14:15:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "5c327a6df7ba38b69304106e470b4fad7f867d5f",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/5c327a6df7ba38b69304106e470b4fad7f867d5f",
+  "commit": {
+   "message": "Merge pull request #3 from acme-demo/feature/PLAT-124-roll-production-node-pools-to-kubernetes\n\nRoll production node pools to Kubernetes 1.31",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-10-20T14:15:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "e23f03ccd6e3a71ea502e8a850fcc626f57d1709",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/e23f03ccd6e3a71ea502e8a850fcc626f57d1709",
+  "commit": {
+   "message": "Merge pull request #6 from acme-demo/bsmith/add-opentelemetry-tracing-to-core-servic\n\nPLAT-127: Add OpenTelemetry tracing to core services",
+   "author": {
+    "name": "bsmith",
+    "date": "2026-10-19T14:36:00Z"
+   }
+  },
+  "author": {
+   "login": "bsmith"
+  }
+ },
+ {
+  "sha": "ff18fe335534a034e8009d9073f6e53d3853933d",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/ff18fe335534a034e8009d9073f6e53d3853933d",
+  "commit": {
+   "message": "Merge pull request #2 from acme-demo/tnguyen/pin-ingress-nginx-to-1-31-compatible-rel\n\nPin ingress-nginx to 1.31 compatible release",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-10-13T15:16:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "ce0843c2c0e908a87d920a56623c70ce1bd9d912",
+  "html_url": "https://github.com/acme-demo/api-gateway/commit/ce0843c2c0e908a87d920a56623c70ce1bd9d912",
+  "commit": {
+   "message": "PLAT-123 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "bsmith",
+    "date": "2026-10-06T17:10:00Z"
+   }
+  },
+  "author": {
+   "login": "bsmith"
+  }
+ }
+]

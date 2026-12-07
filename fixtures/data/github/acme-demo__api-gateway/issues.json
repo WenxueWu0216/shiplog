@@ -1,0 +1,133 @@
+[
+ {
+  "number": 15,
+  "title": "Intermittent 502 from health check endpoint",
+  "body": "Reported by support: intermittent 502 from health check endpoint.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/api-gateway/issues/15",
+  "user": {
+   "login": "bsmith"
+  },
+  "assignee": {
+   "login": "bsmith"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-11-11T11:43:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 13,
+  "title": "Search results ignore archived filter",
+  "body": "Reported by support: search results ignore archived filter.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/api-gateway/issues/13",
+  "user": {
+   "login": "tnguyen"
+  },
+  "assignee": {
+   "login": "tnguyen"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-10-21T09:38:00Z",
+  "closed_at": "2026-10-27T09:38:00Z"
+ },
+ {
+  "number": 7,
+  "title": "Drop unused high-cardinality metrics",
+  "body": "Drop unused high-cardinality metrics.\n\nPart of Observability Revamp.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/api-gateway/issues/7",
+  "user": {
+   "login": "bsmith"
+  },
+  "assignee": {
+   "login": "tnguyen"
+  },
+  "labels": [
+   {
+    "name": "task"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-10-23T17:04:00Z",
+  "closed_at": "2026-11-02T14:00:00Z"
+ },
+ {
+  "number": 3,
+  "title": "Roll production node pools to Kubernetes 1.31",
+  "body": "Roll production node pools to Kubernetes 1.31.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/api-gateway/pull/3",
+  "user": {
+   "login": "rgarcia"
+  },
+  "head": {
+   "ref": "feature/PLAT-124-roll-production-node-pools-to-kubernetes"
+  },
+  "milestone": null,
+  "created_at": "2026-10-19T09:15:00Z",
+  "merged_at": "2026-10-20T14:15:00Z",
+  "closed_at": "2026-10-20T14:15:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/api-gateway/pull/3"
+  },
+  "labels": [],
+  "assignee": null
+ },
+ {
+  "number": 2,
+  "title": "Pin ingress-nginx to 1.31 compatible release",
+  "body": "Pin ingress-nginx to 1.31 compatible release.\n\nCloses #1",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/api-gateway/pull/2",
+  "user": {
+   "login": "tnguyen"
+  },
+  "head": {
+   "ref": "tnguyen/pin-ingress-nginx-to-1-31-compatible-rel"
+  },
+  "milestone": null,
+  "created_at": "2026-10-11T15:16:00Z",
+  "merged_at": "2026-10-13T15:16:00Z",
+  "closed_at": "2026-10-13T15:16:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/api-gateway/pull/2"
+  },
+  "labels": [],
+  "assignee": null
+ },
+ {
+  "number": 1,
+  "title": "Ingress controller crashloops on 1.31 nodes",
+  "body": "Ingress controller crashloops on 1.31 nodes.\n\nPart of Kubernetes 1.31 Upgrade.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/api-gateway/issues/1",
+  "user": {
+   "login": "ylin"
+  },
+  "assignee": {
+   "login": "tnguyen"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Kubernetes 1.31 Upgrade"
+  },
+  "created_at": "2026-09-27T13:25:00Z",
+  "closed_at": "2026-10-13T15:16:00Z"
+ }
+]

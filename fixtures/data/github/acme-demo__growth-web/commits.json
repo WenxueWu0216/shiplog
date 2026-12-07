@@ -1,0 +1,380 @@
+[
+ {
+  "sha": "5de7818bb5da24688c6f5a9c33814f5762fb96f0",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/5de7818bb5da24688c6f5a9c33814f5762fb96f0",
+  "commit": {
+   "message": "Update CI cache key (#35)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-12-04T12:56:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "6a671ecc4a17fe9363e08fb218fa029e3cf74354",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/6a671ecc4a17fe9363e08fb218fa029e3cf74354",
+  "commit": {
+   "message": "Render localized prices server-side (#24)",
+   "author": {
+    "name": "egarcia",
+    "date": "2026-11-27T18:57:00Z"
+   }
+  },
+  "author": {
+   "login": "egarcia"
+  }
+ },
+ {
+  "sha": "15a0178344b69e2fe6c3889883870307ebca6ca9",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/15a0178344b69e2fe6c3889883870307ebca6ca9",
+  "commit": {
+   "message": "Fix intermittent 502 from health check endpoint (#34)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-11-26T10:33:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "7db2a17e42bb68de2af4cce5cddc68d655a25f59",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/7db2a17e42bb68de2af4cce5cddc68d655a25f59",
+  "commit": {
+   "message": "Add tests for integrate experiment assignment SDK (#22)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-11-25T17:53:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "dee7b644706067ab250bc6e7e3aa471c8da9ec93",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/dee7b644706067ab250bc6e7e3aa471c8da9ec93",
+  "commit": {
+   "message": "Integrate experiment assignment SDK (#21)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-11-23T17:53:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "f27c07f57ca13fc47551e638b4a041f3dee406e8",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/f27c07f57ca13fc47551e638b4a041f3dee406e8",
+  "commit": {
+   "message": "Flag referral signups from disposable domains (#16)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-11-16T12:28:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "18d42af1f53c77bf727ea8e2c73fa90823c77e7a",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/18d42af1f53c77bf727ea8e2c73fa90823c77e7a",
+  "commit": {
+   "message": "Add tests for build plan comparison table (#20)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-11-14T11:53:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "8138e9663366a3116edbbe9453089e3f11bb4cbe",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/8138e9663366a3116edbbe9453089e3f11bb4cbe",
+  "commit": {
+   "message": "Remove dead feature flags (#32)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-11-12T10:20:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "4409a2329ef50006a43e3769dd98661908ccb63c",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/4409a2329ef50006a43e3769dd98661908ccb63c",
+  "commit": {
+   "message": "GRW-120 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "oberg",
+    "date": "2026-11-12T09:51:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "cebbdcb73d0b8c4370fe98a02b27df8761307c05",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/cebbdcb73d0b8c4370fe98a02b27df8761307c05",
+  "commit": {
+   "message": "Build plan comparison table (#19)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-11-11T11:53:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "42f803f436ad61dd9132f7ad9632b0917c7f2cba",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/42f803f436ad61dd9132f7ad9632b0917c7f2cba",
+  "commit": {
+   "message": "Add referral dashboard page (#15)",
+   "author": {
+    "name": "egarcia",
+    "date": "2026-11-09T14:02:00Z"
+   }
+  },
+  "author": {
+   "login": "egarcia"
+  }
+ },
+ {
+  "sha": "41802f2ff11425e409e3c3c32c10514f38c2c39e",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/41802f2ff11425e409e3c3c32c10514f38c2c39e",
+  "commit": {
+   "message": "Add annual billing toggle experiment (#17)",
+   "author": {
+    "name": "kwong",
+    "date": "2026-11-05T12:45:00Z"
+   }
+  },
+  "author": {
+   "login": "kwong"
+  }
+ },
+ {
+  "sha": "84685b61c79664706709ab4c5be04057907e897c",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/84685b61c79664706709ab4c5be04057907e897c",
+  "commit": {
+   "message": "Add tests for prevent double referral credit on upgrade (#13)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-11-04T18:22:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "c5acb0685ae82b36ce7bb22b8941411316739251",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/c5acb0685ae82b36ce7bb22b8941411316739251",
+  "commit": {
+   "message": "Prevent double referral credit on upgrade (#12)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-11-02T18:22:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "461af27f25a1ba53926893edfe2a7b12de01282a",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/461af27f25a1ba53926893edfe2a7b12de01282a",
+  "commit": {
+   "message": "Add referral rewards ledger (#10)",
+   "author": {
+    "name": "egarcia",
+    "date": "2026-10-26T14:51:00Z"
+   }
+  },
+  "author": {
+   "login": "egarcia"
+  }
+ },
+ {
+  "sha": "dc7069113a390eea9780ff208aa62560230f757d",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/dc7069113a390eea9780ff208aa62560230f757d",
+  "commit": {
+   "message": "Remove dead feature flags (#30)",
+   "author": {
+    "name": "egarcia",
+    "date": "2026-10-26T12:02:00Z"
+   }
+  },
+  "author": {
+   "login": "egarcia"
+  }
+ },
+ {
+  "sha": "29fd96b2a5176da0f4324d925cfef9541de067d0",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/29fd96b2a5176da0f4324d925cfef9541de067d0",
+  "commit": {
+   "message": "Add invite teammates step to onboarding (#8)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-10-26T11:56:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "a307c31e99722a0ed65b61710487286342ec600e",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/a307c31e99722a0ed65b61710487286342ec600e",
+  "commit": {
+   "message": "Fix slow query on audit log page (#29)",
+   "author": {
+    "name": "kwong",
+    "date": "2026-10-23T16:32:00Z"
+   }
+  },
+  "author": {
+   "login": "kwong"
+  }
+ },
+ {
+  "sha": "6329cfd3606de4eb3f0121f3e35c18a0f9f4886c",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/6329cfd3606de4eb3f0121f3e35c18a0f9f4886c",
+  "commit": {
+   "message": "Generate referral links with attribution cookie (#9)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-10-19T15:50:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "0d7b2ea8f6dd6015e9dc85614109752ae3d77f01",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/0d7b2ea8f6dd6015e9dc85614109752ae3d77f01",
+  "commit": {
+   "message": "Add onboarding funnel analytics events (#7)",
+   "author": {
+    "name": "egarcia",
+    "date": "2026-10-19T12:13:00Z"
+   }
+  },
+  "author": {
+   "login": "egarcia"
+  }
+ },
+ {
+  "sha": "ab5b95f4af0af748026348f701397a296d4fdbf8",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/ab5b95f4af0af748026348f701397a296d4fdbf8",
+  "commit": {
+   "message": "Add tests for accept plus-addressed emails in signup (#6)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-10-15T13:50:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "11354113724bf80b67970ab1eb2b50b5b21a30cc",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/11354113724bf80b67970ab1eb2b50b5b21a30cc",
+  "commit": {
+   "message": "Accept plus-addressed emails in signup (#5)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-10-13T13:50:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "ee36196bea01558319c14c26c647ebd16bec1ab7",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/ee36196bea01558319c14c26c647ebd16bec1ab7",
+  "commit": {
+   "message": "Offer workspace templates during signup (#3)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-10-08T11:50:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "932df0745f04b0c2b3c721a829da5ad20963423a",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/932df0745f04b0c2b3c721a829da5ad20963423a",
+  "commit": {
+   "message": "Bump actions/checkout to v5 (#27)",
+   "author": {
+    "name": "nadeyemi",
+    "date": "2026-10-08T11:00:00Z"
+   }
+  },
+  "author": {
+   "login": "nadeyemi"
+  }
+ },
+ {
+  "sha": "522baa45e99c7e50dd8f90d5d47dd7c2d10878d0",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/522baa45e99c7e50dd8f90d5d47dd7c2d10878d0",
+  "commit": {
+   "message": "GRW-124 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "egarcia",
+    "date": "2026-10-05T14:45:00Z"
+   }
+  },
+  "author": {
+   "login": "egarcia"
+  }
+ },
+ {
+  "sha": "ebe2eb3bd26c0cf8309ff5b20be0a71d019705ee",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/ebe2eb3bd26c0cf8309ff5b20be0a71d019705ee",
+  "commit": {
+   "message": "Build three-step onboarding wizard (#1)",
+   "author": {
+    "name": "oberg",
+    "date": "2026-09-30T15:55:00Z"
+   }
+  },
+  "author": {
+   "login": "oberg"
+  }
+ },
+ {
+  "sha": "850203abbb933a15b136d5fb10d168240291be02",
+  "html_url": "https://github.com/acme-demo/growth-web/commit/850203abbb933a15b136d5fb10d168240291be02",
+  "commit": {
+   "message": "Upgrade pytest to 8.4 (#26)",
+   "author": {
+    "name": "kwong",
+    "date": "2026-09-29T11:53:00Z"
+   }
+  },
+  "author": {
+   "login": "kwong"
+  }
+ }
+]

@@ -1,0 +1,461 @@
+[
+ {
+  "number": 36,
+  "title": "Experiment: switch JSON encoder",
+  "body": "Trying orjson; closing, gains were small.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/36",
+  "user": {
+   "login": "egarcia"
+  },
+  "head": {
+   "ref": "egarcia/orjson-experiment"
+  },
+  "milestone": null,
+  "created_at": "2026-10-13T18:30:00Z",
+  "merged_at": null,
+  "closed_at": "2026-10-15T18:30:00Z"
+ },
+ {
+  "number": 35,
+  "title": "Update CI cache key",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/35",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/update-ci-cache-key"
+  },
+  "milestone": null,
+  "created_at": "2026-12-01T09:56:00Z",
+  "merged_at": "2026-12-04T12:56:00Z",
+  "closed_at": "2026-12-04T12:56:00Z"
+ },
+ {
+  "number": 34,
+  "title": "Fix intermittent 502 from health check endpoint",
+  "body": "Fixes #33",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/34",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "nadeyemi/fix-intermittent-502-from-health-check-endpo"
+  },
+  "milestone": null,
+  "created_at": "2026-11-23T05:33:00Z",
+  "merged_at": "2026-11-26T10:33:00Z",
+  "closed_at": "2026-11-26T10:33:00Z"
+ },
+ {
+  "number": 32,
+  "title": "Remove dead feature flags",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/32",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/remove-dead-feature-flags"
+  },
+  "milestone": null,
+  "created_at": "2026-11-10T05:20:00Z",
+  "merged_at": "2026-11-12T10:20:00Z",
+  "closed_at": "2026-11-12T10:20:00Z"
+ },
+ {
+  "number": 30,
+  "title": "Remove dead feature flags",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/30",
+  "user": {
+   "login": "egarcia"
+  },
+  "head": {
+   "ref": "egarcia/remove-dead-feature-flags"
+  },
+  "milestone": null,
+  "created_at": "2026-10-23T12:02:00Z",
+  "merged_at": "2026-10-26T12:02:00Z",
+  "closed_at": "2026-10-26T12:02:00Z"
+ },
+ {
+  "number": 29,
+  "title": "Fix slow query on audit log page",
+  "body": "Fixes #28",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/29",
+  "user": {
+   "login": "kwong"
+  },
+  "head": {
+   "ref": "kwong/fix-slow-query-on-audit-log-page"
+  },
+  "milestone": null,
+  "created_at": "2026-10-22T15:32:00Z",
+  "merged_at": "2026-10-23T16:32:00Z",
+  "closed_at": "2026-10-23T16:32:00Z"
+ },
+ {
+  "number": 27,
+  "title": "Bump actions/checkout to v5",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/27",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "nadeyemi/bump-actions-checkout-to-v5"
+  },
+  "milestone": null,
+  "created_at": "2026-10-04T05:00:00Z",
+  "merged_at": "2026-10-08T11:00:00Z",
+  "closed_at": "2026-10-08T11:00:00Z"
+ },
+ {
+  "number": 26,
+  "title": "Upgrade pytest to 8.4",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/26",
+  "user": {
+   "login": "kwong"
+  },
+  "head": {
+   "ref": "kwong/upgrade-pytest-to-8-4"
+  },
+  "milestone": null,
+  "created_at": "2026-09-28T07:53:00Z",
+  "merged_at": "2026-09-29T11:53:00Z",
+  "closed_at": "2026-09-29T11:53:00Z"
+ },
+ {
+  "number": 25,
+  "title": "Add enterprise contact form",
+  "body": "Add enterprise contact form.\n\nTesting: unit + staging.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/25",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "feature/GRW-130-add-enterprise-contact-form"
+  },
+  "milestone": null,
+  "created_at": "2026-12-05T11:00:00Z",
+  "merged_at": null,
+  "closed_at": null
+ },
+ {
+  "number": 24,
+  "title": "Render localized prices server-side",
+  "body": "Render localized prices server-side.\n\nResolves #23",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/24",
+  "user": {
+   "login": "egarcia"
+  },
+  "head": {
+   "ref": "egarcia/render-localized-prices-server-side"
+  },
+  "milestone": null,
+  "created_at": "2026-11-24T18:57:00Z",
+  "merged_at": "2026-11-27T18:57:00Z",
+  "closed_at": "2026-11-27T18:57:00Z"
+ },
+ {
+  "number": 22,
+  "title": "Add tests for integrate experiment assignment SDK",
+  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/22",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "nadeyemi/add-tests-for-integrate-experiment-assig"
+  },
+  "milestone": null,
+  "created_at": "2026-11-21T16:53:00Z",
+  "merged_at": "2026-11-25T17:53:00Z",
+  "closed_at": "2026-11-25T17:53:00Z"
+ },
+ {
+  "number": 21,
+  "title": "Integrate experiment assignment SDK",
+  "body": "Integrate experiment assignment SDK.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/21",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "feature/GRW-129-integrate-experiment-assignment-sdk"
+  },
+  "milestone": null,
+  "created_at": "2026-11-21T15:53:00Z",
+  "merged_at": "2026-11-23T17:53:00Z",
+  "closed_at": "2026-11-23T17:53:00Z"
+ },
+ {
+  "number": 20,
+  "title": "Add tests for build plan comparison table",
+  "body": "Follow-up.\n\nRefs acme-demo/growth-web#18",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/20",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/add-tests-for-build-plan-comparison-tabl"
+  },
+  "milestone": null,
+  "created_at": "2026-11-13T08:53:00Z",
+  "merged_at": "2026-11-14T11:53:00Z",
+  "closed_at": "2026-11-14T11:53:00Z"
+ },
+ {
+  "number": 19,
+  "title": "Build plan comparison table",
+  "body": "Build plan comparison table.\n\nFixes acme-demo/growth-web#18",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/19",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/build-plan-comparison-table"
+  },
+  "milestone": null,
+  "created_at": "2026-11-09T06:53:00Z",
+  "merged_at": "2026-11-11T11:53:00Z",
+  "closed_at": "2026-11-11T11:53:00Z"
+ },
+ {
+  "number": 17,
+  "title": "Add annual billing toggle experiment",
+  "body": "Implements GRW-128.\n\nPart of Pricing Page Experiments.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/17",
+  "user": {
+   "login": "kwong"
+  },
+  "head": {
+   "ref": "kwong/add-annual-billing-toggle-experiment"
+  },
+  "milestone": null,
+  "created_at": "2026-11-03T09:45:00Z",
+  "merged_at": "2026-11-05T12:45:00Z",
+  "closed_at": "2026-11-05T12:45:00Z"
+ },
+ {
+  "number": 16,
+  "title": "Flag referral signups from disposable domains",
+  "body": "Flag referral signups from disposable domains.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/16",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "feature/GRW-126-flag-referral-signups-from-disposable-do"
+  },
+  "milestone": null,
+  "created_at": "2026-11-14T09:28:00Z",
+  "merged_at": "2026-11-16T12:28:00Z",
+  "closed_at": "2026-11-16T12:28:00Z"
+ },
+ {
+  "number": 15,
+  "title": "Add referral dashboard page",
+  "body": "Add referral dashboard page.\n\nCloses #14",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/15",
+  "user": {
+   "login": "egarcia"
+  },
+  "head": {
+   "ref": "egarcia/add-referral-dashboard-page"
+  },
+  "milestone": null,
+  "created_at": "2026-11-08T12:02:00Z",
+  "merged_at": "2026-11-09T14:02:00Z",
+  "closed_at": "2026-11-09T14:02:00Z"
+ },
+ {
+  "number": 13,
+  "title": "Add tests for prevent double referral credit on upgrade",
+  "body": "Follow-up.\n\nRefs acme-demo/growth-web#11",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/13",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/add-tests-for-prevent-double-referral-cr"
+  },
+  "milestone": null,
+  "created_at": "2026-11-01T12:22:00Z",
+  "merged_at": "2026-11-04T18:22:00Z",
+  "closed_at": "2026-11-04T18:22:00Z"
+ },
+ {
+  "number": 12,
+  "title": "Prevent double referral credit on upgrade",
+  "body": "Prevent double referral credit on upgrade.\n\nResolves acme-demo/growth-web#11",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/12",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/prevent-double-referral-credit-on-upgrad"
+  },
+  "milestone": null,
+  "created_at": "2026-10-31T16:22:00Z",
+  "merged_at": "2026-11-02T18:22:00Z",
+  "closed_at": "2026-11-02T18:22:00Z"
+ },
+ {
+  "number": 10,
+  "title": "Add referral rewards ledger",
+  "body": "Implements GRW-125.\n\nPart of Referral Program.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/10",
+  "user": {
+   "login": "egarcia"
+  },
+  "head": {
+   "ref": "egarcia/add-referral-rewards-ledger"
+  },
+  "milestone": null,
+  "created_at": "2026-10-24T10:51:00Z",
+  "merged_at": "2026-10-26T14:51:00Z",
+  "closed_at": "2026-10-26T14:51:00Z"
+ },
+ {
+  "number": 9,
+  "title": "Generate referral links with attribution cookie",
+  "body": "Generate referral links with attribution cookie.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/9",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "feature/GRW-124-generate-referral-links-with-attribution"
+  },
+  "milestone": null,
+  "created_at": "2026-10-18T09:50:00Z",
+  "merged_at": "2026-10-19T15:50:00Z",
+  "closed_at": "2026-10-19T15:50:00Z"
+ },
+ {
+  "number": 8,
+  "title": "Add invite teammates step to onboarding",
+  "body": "Implements GRW-122.\n\nPart of Onboarding Redesign.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/8",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/add-invite-teammates-step-to-onboarding"
+  },
+  "milestone": null,
+  "created_at": "2026-10-25T09:56:00Z",
+  "merged_at": "2026-10-26T11:56:00Z",
+  "closed_at": "2026-10-26T11:56:00Z"
+ },
+ {
+  "number": 7,
+  "title": "Add onboarding funnel analytics events",
+  "body": "Add onboarding funnel analytics events.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/7",
+  "user": {
+   "login": "egarcia"
+  },
+  "head": {
+   "ref": "feature/GRW-121-add-onboarding-funnel-analytics-events"
+  },
+  "milestone": null,
+  "created_at": "2026-10-18T10:13:00Z",
+  "merged_at": "2026-10-19T12:13:00Z",
+  "closed_at": "2026-10-19T12:13:00Z"
+ },
+ {
+  "number": 6,
+  "title": "Add tests for accept plus-addressed emails in signup",
+  "body": "Follow-up.\n\nRefs #4",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/6",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "nadeyemi/add-tests-for-accept-plus-addressed-emai"
+  },
+  "milestone": null,
+  "created_at": "2026-10-13T10:50:00Z",
+  "merged_at": "2026-10-15T13:50:00Z",
+  "closed_at": "2026-10-15T13:50:00Z"
+ },
+ {
+  "number": 5,
+  "title": "Accept plus-addressed emails in signup",
+  "body": "Accept plus-addressed emails in signup.\n\nFixes #4",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/5",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "head": {
+   "ref": "nadeyemi/accept-plus-addressed-emails-in-signup"
+  },
+  "milestone": null,
+  "created_at": "2026-10-12T10:50:00Z",
+  "merged_at": "2026-10-13T13:50:00Z",
+  "closed_at": "2026-10-13T13:50:00Z"
+ },
+ {
+  "number": 3,
+  "title": "Offer workspace templates during signup",
+  "body": "Offer workspace templates during signup.\n\nCloses #2",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/3",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/offer-workspace-templates-during-signup"
+  },
+  "milestone": null,
+  "created_at": "2026-10-04T06:50:00Z",
+  "merged_at": "2026-10-08T11:50:00Z",
+  "closed_at": "2026-10-08T11:50:00Z"
+ },
+ {
+  "number": 1,
+  "title": "Build three-step onboarding wizard",
+  "body": "Build three-step onboarding wizard.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/1",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "feature/GRW-120-build-three-step-onboarding-wizard"
+  },
+  "milestone": null,
+  "created_at": "2026-09-28T11:55:00Z",
+  "merged_at": "2026-09-30T15:55:00Z",
+  "closed_at": "2026-09-30T15:55:00Z"
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "sha": "1ef3ea4450ea7da760487e15580dc5ab6a8ad9cb",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/1ef3ea4450ea7da760487e15580dc5ab6a8ad9cb",
+  "commit": {
+   "message": "PAY-124 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-12-03T13:46:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "e1c60aa3d510bb0432d90dcd57bb7d973ac4da9a",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/e1c60aa3d510bb0432d90dcd57bb7d973ac4da9a",
+  "commit": {
+   "message": "Add access review export script (#15)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-11-27T11:16:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "ac127e938005ce74721888ff4a3adf9934b3ff60",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/ac127e938005ce74721888ff4a3adf9934b3ff60",
+  "commit": {
+   "message": "Redact card numbers in request logs (#13)",
+   "author": {
+    "name": "jkowalski",
+    "date": "2026-11-19T15:55:00Z"
+   }
+  },
+  "author": {
+   "login": "jkowalski"
+  }
+ },
+ {
+  "sha": "fc2e6a591ce3bc0c10755c97f5f554ed83239ef5",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/fc2e6a591ce3bc0c10755c97f5f554ed83239ef5",
+  "commit": {
+   "message": "Add daily refund reconciliation job (#11)",
+   "author": {
+    "name": "mchen",
+    "date": "2026-11-17T16:26:00Z"
+   }
+  },
+  "author": {
+   "login": "mchen"
+  }
+ },
+ {
+  "sha": "1570266b42b38755cd37880e16ac4191a26aa0ae",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/1570266b42b38755cd37880e16ac4191a26aa0ae",
+  "commit": {
+   "message": "Automate card vault key rotation (#12)",
+   "author": {
+    "name": "jkowalski",
+    "date": "2026-11-10T13:17:00Z"
+   }
+  },
+  "author": {
+   "login": "jkowalski"
+  }
+ },
+ {
+  "sha": "abd0d7fb1292618550e40d54712ea6b36471fde4",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/abd0d7fb1292618550e40d54712ea6b36471fde4",
+  "commit": {
+   "message": "Backfill refund reason codes migration (#10)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-11-06T11:48:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "fcf00fecb91ee9e5efe09f07cefe2a1f727d8349",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/fcf00fecb91ee9e5efe09f07cefe2a1f727d8349",
+  "commit": {
+   "message": "Add order summary sidebar component (#7)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-11-02T16:58:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "174c77a2dd02de92a49636a2fa7f0eab4c4f9b06",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/174c77a2dd02de92a49636a2fa7f0eab4c4f9b06",
+  "commit": {
+   "message": "Fix coupon input focus on mobile Safari (#5)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-28T12:07:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "15bd448ff26149edbe4c5ce666c1494e7691b06f",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/15bd448ff26149edbe4c5ce666c1494e7691b06f",
+  "commit": {
+   "message": "PAY-128: Trigger automatic refunds on failed shipment events (#8)",
+   "author": {
+    "name": "mchen",
+    "date": "2026-10-20T14:30:00Z"
+   }
+  },
+  "author": {
+   "login": "mchen"
+  }
+ },
+ {
+  "sha": "cc4169a3ae3a2b7fdfe01893f3aed0b6c7ac1491",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/cc4169a3ae3a2b7fdfe01893f3aed0b6c7ac1491",
+  "commit": {
+   "message": "Add tests for add Apple Pay button to checkout (#4)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-18T17:55:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "482c9cbc43435cc52eae05cf96d0cc5fd4c28c2e",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/482c9cbc43435cc52eae05cf96d0cc5fd4c28c2e",
+  "commit": {
+   "message": "Add Apple Pay button to checkout (#3)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-16T17:55:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "c6f877186d76b07e881ed162ae2eb1547f150524",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/c6f877186d76b07e881ed162ae2eb1547f150524",
+  "commit": {
+   "message": "Add tests for build single-page checkout layout (#2)",
+   "author": {
+    "name": "mchen",
+    "date": "2026-10-01T11:58:00Z"
+   }
+  },
+  "author": {
+   "login": "mchen"
+  }
+ },
+ {
+  "sha": "6b4cb2424a23d5962217beaddbc496cb8e81973e",
+  "html_url": "https://github.com/acme-demo/checkout-web/commit/6b4cb2424a23d5962217beaddbc496cb8e81973e",
+  "commit": {
+   "message": "Build single-page checkout layout (#1)",
+   "author": {
+    "name": "mchen",
+    "date": "2026-09-30T11:58:00Z"
+   }
+  },
+  "author": {
+   "login": "mchen"
+  }
+ }
+]

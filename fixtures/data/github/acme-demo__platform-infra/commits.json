@@ -1,0 +1,184 @@
+[
+ {
+  "sha": "833edd4b6aed88726ea6d05ea02880569db59658",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/833edd4b6aed88726ea6d05ea02880569db59658",
+  "commit": {
+   "message": "Merge pull request #15 from acme-demo/rgarcia/bump-actions-checkout-to-v5\n\nBump actions/checkout to v5",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-12-04T14:19:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "65322a48cbbc6c9419f48c75687dd5121032888d",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/65322a48cbbc6c9419f48c75687dd5121032888d",
+  "commit": {
+   "message": "Merge pull request #11 from acme-demo/tnguyen/add-tests-for-provision-redis-cluster-fo\n\nAdd tests for provision Redis cluster for rate limit state",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-29T12:03:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "d0930b643414c2dce9f8f71fa6d21040bb7352c1",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/d0930b643414c2dce9f8f71fa6d21040bb7352c1",
+  "commit": {
+   "message": "Merge pull request #10 from acme-demo/feature/PLAT-134-provision-redis-cluster-for-rate-limit-s\n\nProvision Redis cluster for rate limit state",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-27T12:03:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "e07b59d80a5527a25fb65b55ea14843a72c39a28",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/e07b59d80a5527a25fb65b55ea14843a72c39a28",
+  "commit": {
+   "message": "Merge pull request #9 from acme-demo/tnguyen/add-tests-for-return-ratelimit-headers-f\n\nAdd tests for return RateLimit-* headers from gateway",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-21T13:26:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "538ae1c130312932940a3537e8566431e258d268",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/538ae1c130312932940a3537e8566431e258d268",
+  "commit": {
+   "message": "Merge pull request #8 from acme-demo/tnguyen/return-ratelimit-headers-from-gateway\n\nReturn RateLimit-* headers from gateway",
+   "author": {
+    "name": "tnguyen",
+    "date": "2026-11-19T13:26:00Z"
+   }
+  },
+  "author": {
+   "login": "tnguyen"
+  }
+ },
+ {
+  "sha": "31e7aed141cbcc3a0fdf7cc6eb8a25fccda79077",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/31e7aed141cbcc3a0fdf7cc6eb8a25fccda79077",
+  "commit": {
+   "message": "Merge pull request #4 from acme-demo/feature/PLAT-130-route-alerts-by-codeowners-service-owner\n\nRoute alerts by CODEOWNERS service ownership",
+   "author": {
+    "name": "ylin",
+    "date": "2026-11-16T15:52:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "726c2c95f8dca309b5b39023fd09e37c7f9c1321",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/726c2c95f8dca309b5b39023fd09e37c7f9c1321",
+  "commit": {
+   "message": "Merge pull request #6 from acme-demo/ylin/add-tests-for-add-per-tenant-token-bucke\n\nAdd tests for add per-tenant token bucket rate limiter",
+   "author": {
+    "name": "ylin",
+    "date": "2026-11-14T17:52:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "3196cd441c0df645d0a32611b14aed54bb69e1f0",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/3196cd441c0df645d0a32611b14aed54bb69e1f0",
+  "commit": {
+   "message": "Merge pull request #14 from acme-demo/rgarcia/remove-dead-feature-flags\n\nRemove dead feature flags",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-11-13T11:03:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "a648a58c109257f76862bf793f4f8b9d28f1a81b",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/a648a58c109257f76862bf793f4f8b9d28f1a81b",
+  "commit": {
+   "message": "Merge pull request #5 from acme-demo/feature/PLAT-133-add-per-tenant-token-bucket-rate-limiter\n\nAdd per-tenant token bucket rate limiter",
+   "author": {
+    "name": "ylin",
+    "date": "2026-11-11T17:52:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "fc7383bf9e6fb2b700e5e81305fbec3a2dc378f2",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/fc7383bf9e6fb2b700e5e81305fbec3a2dc378f2",
+  "commit": {
+   "message": "Merge pull request #13 from acme-demo/bsmith/update-ci-cache-key\n\nUpdate CI cache key",
+   "author": {
+    "name": "bsmith",
+    "date": "2026-10-29T17:35:00Z"
+   }
+  },
+  "author": {
+   "login": "bsmith"
+  }
+ },
+ {
+  "sha": "b7e49f36568a8c29b221713908ba9bd97e318ad6",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/b7e49f36568a8c29b221713908ba9bd97e318ad6",
+  "commit": {
+   "message": "Merge pull request #3 from acme-demo/rgarcia/add-slo-dashboards-for-tier-1-services\n\nAdd SLO dashboards for tier-1 services",
+   "author": {
+    "name": "rgarcia",
+    "date": "2026-10-23T14:01:00Z"
+   }
+  },
+  "author": {
+   "login": "rgarcia"
+  }
+ },
+ {
+  "sha": "2bb71c682097798c8cd3e418ed4142bae9729f3f",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/2bb71c682097798c8cd3e418ed4142bae9729f3f",
+  "commit": {
+   "message": "Merge pull request #2 from acme-demo/ylin/migrate-manifests-to-pod-security-admiss\n\nMigrate manifests to Pod Security Admission",
+   "author": {
+    "name": "ylin",
+    "date": "2026-10-06T16:50:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ },
+ {
+  "sha": "6fad79364406c053f895fc553fd3be98261f40df",
+  "html_url": "https://github.com/acme-demo/platform-infra/commit/6fad79364406c053f895fc553fd3be98261f40df",
+  "commit": {
+   "message": "Merge pull request #1 from acme-demo/ylin/bump-staging-cluster-to-kubernetes-1-31\n\nPLAT-122: Bump staging cluster to Kubernetes 1.31",
+   "author": {
+    "name": "ylin",
+    "date": "2026-09-29T15:16:00Z"
+   }
+  },
+  "author": {
+   "login": "ylin"
+  }
+ }
+]

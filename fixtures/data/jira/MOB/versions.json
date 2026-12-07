@@ -1,0 +1,16 @@
+[
+ {
+  "id": "10001",
+  "name": "Offline Mode",
+  "startDate": "2026-09-28",
+  "releaseDate": "2026-11-13",
+  "released": true
+ },
+ {
+  "id": "10002",
+  "name": "Push Notifications v2",
+  "startDate": "2026-11-09",
+  "releaseDate": "2026-12-18",
+  "released": false
+ }
+]

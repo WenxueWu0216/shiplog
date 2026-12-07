@@ -1,0 +1,16 @@
+[
+ {
+  "id": "10001",
+  "name": "Onboarding Redesign",
+  "startDate": "2026-09-28",
+  "releaseDate": "2026-10-30",
+  "released": true
+ },
+ {
+  "id": "10002",
+  "name": "Pricing Page Experiments",
+  "startDate": "2026-11-02",
+  "releaseDate": "2026-12-11",
+  "released": false
+ }
+]

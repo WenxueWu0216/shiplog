@@ -1,0 +1,16 @@
+[
+ {
+  "id": "10001",
+  "name": "Kubernetes 1.31 Upgrade",
+  "startDate": "2026-09-28",
+  "releaseDate": "2026-10-30",
+  "released": true
+ },
+ {
+  "id": "10002",
+  "name": "Gateway Rate Limiting",
+  "startDate": "2026-11-09",
+  "releaseDate": "2026-12-18",
+  "released": false
+ }
+]

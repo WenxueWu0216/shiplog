@@ -1,0 +1,611 @@
+{
+ "issues": [
+  {
+   "key": "GRW-119",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-119",
+   "fields": {
+    "summary": "Onboarding Redesign",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-18T16:25:00.000+0000",
+    "resolutiondate": "2026-10-30T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-egarcia",
+     "displayName": "Elena Garcia"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Onboarding Redesign."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-10-30"
+   }
+  },
+  {
+   "key": "GRW-120",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-120",
+   "fields": {
+    "summary": "Three-step onboarding wizard",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-16T14:13:00.000+0000",
+    "resolutiondate": "2026-09-30T15:55:00.000+0000",
+    "assignee": {
+     "accountId": "acc-oberg",
+     "displayName": "Olaf Berg"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Onboarding Redesign"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Three-step onboarding wizard. Part of Onboarding Redesign."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "GRW-119",
+     "fields": {
+      "summary": "Onboarding Redesign",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-121",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-121",
+   "fields": {
+    "summary": "Onboarding funnel tracking",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-12T11:30:00.000+0000",
+    "resolutiondate": "2026-10-19T12:13:00.000+0000",
+    "assignee": {
+     "accountId": "acc-egarcia",
+     "displayName": "Elena Garcia"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Onboarding funnel tracking. Part of Onboarding Redesign."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "GRW-119",
+     "fields": {
+      "summary": "Onboarding Redesign",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-122",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-122",
+   "fields": {
+    "summary": "Invite teammates step",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-10T18:05:00.000+0000",
+    "resolutiondate": "2026-10-26T11:56:00.000+0000",
+    "assignee": {
+     "accountId": "acc-oberg",
+     "displayName": "Olaf Berg"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Invite teammates step. Part of Onboarding Redesign."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "GRW-119",
+     "fields": {
+      "summary": "Onboarding Redesign",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-123",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-123",
+   "fields": {
+    "summary": "Referral program",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-02T15:49:00.000+0000",
+    "resolutiondate": "2026-11-20T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-kwong",
+     "displayName": "Kevin Wong"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Referral Program."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-11-20"
+   }
+  },
+  {
+   "key": "GRW-124",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-124",
+   "fields": {
+    "summary": "Referral links with attribution",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-04T14:18:00.000+0000",
+    "resolutiondate": "2026-10-19T15:50:00.000+0000",
+    "assignee": {
+     "accountId": "acc-nadeyemi",
+     "displayName": "Nia Adeyemi"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Referral links with attribution. Part of Referral Program."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "GRW-123",
+     "fields": {
+      "summary": "Referral Program",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-125",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-125",
+   "fields": {
+    "summary": "Referral rewards ledger",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-13T13:44:00.000+0000",
+    "resolutiondate": "2026-10-26T14:51:00.000+0000",
+    "assignee": {
+     "accountId": "acc-egarcia",
+     "displayName": "Elena Garcia"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Referral rewards ledger. Part of Referral Program."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "GRW-123",
+     "fields": {
+      "summary": "Referral Program",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-126",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-126",
+   "fields": {
+    "summary": "Fraud checks for referral signups",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-01T18:08:00.000+0000",
+    "resolutiondate": "2026-11-16T12:28:00.000+0000",
+    "assignee": {
+     "accountId": "acc-nadeyemi",
+     "displayName": "Nia Adeyemi"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Fraud checks for referral signups. Part of Referral Program."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "GRW-123",
+     "fields": {
+      "summary": "Referral Program",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-127",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-127",
+   "fields": {
+    "summary": "Pricing Page Experiments",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-10-23T18:40:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-nadeyemi",
+     "displayName": "Nia Adeyemi"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Pricing Page Experiments."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-12-11"
+   }
+  },
+  {
+   "key": "GRW-128",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-128",
+   "fields": {
+    "summary": "Annual billing toggle experiment",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-29T13:20:00.000+0000",
+    "resolutiondate": "2026-11-05T12:45:00.000+0000",
+    "assignee": {
+     "accountId": "acc-kwong",
+     "displayName": "Kevin Wong"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Annual billing toggle experiment. Part of Pricing Page Experiments."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "GRW-127",
+     "fields": {
+      "summary": "Pricing Page Experiments",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-129",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-129",
+   "fields": {
+    "summary": "Experiment assignment service integration",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-17T10:28:00.000+0000",
+    "resolutiondate": "2026-11-23T17:53:00.000+0000",
+    "assignee": {
+     "accountId": "acc-nadeyemi",
+     "displayName": "Nia Adeyemi"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Pricing Page Experiments"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Experiment assignment service integration. Part of Pricing Page Experiments."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "GRW-127",
+     "fields": {
+      "summary": "Pricing Page Experiments",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "GRW-130",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/GRW-130",
+   "fields": {
+    "summary": "Enterprise contact form on pricing page",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "In Review",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-11-21T09:28:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-nadeyemi",
+     "displayName": "Nia Adeyemi"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Pricing Page Experiments"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Enterprise contact form on pricing page. Part of Pricing Page Experiments."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "GRW-127",
+     "fields": {
+      "summary": "Pricing Page Experiments",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "isLast": true
+}

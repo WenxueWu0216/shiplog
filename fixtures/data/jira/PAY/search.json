@@ -1,0 +1,877 @@
+{
+ "issues": [
+  {
+   "key": "PAY-121",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-121",
+   "fields": {
+    "summary": "Checkout v2",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-18T17:06:00.000+0000",
+    "resolutiondate": "2026-11-06T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-mchen",
+     "displayName": "Mei Chen"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Checkout v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-11-06"
+   }
+  },
+  {
+   "key": "PAY-122",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-122",
+   "fields": {
+    "summary": "Single-page checkout layout",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-16T12:02:00.000+0000",
+    "resolutiondate": "2026-09-30T11:58:00.000+0000",
+    "assignee": {
+     "accountId": "acc-mchen",
+     "displayName": "Mei Chen"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Checkout v2"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Single-page checkout layout. Part of Checkout v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PAY-121",
+     "fields": {
+      "summary": "Checkout v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-123",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-123",
+   "fields": {
+    "summary": "Saved cards for returning customers",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-25T12:50:00.000+0000",
+    "resolutiondate": "2026-10-05T18:23:00.000+0000",
+    "assignee": {
+     "accountId": "acc-priya-r",
+     "displayName": "Priya Raman"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Checkout v2"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Saved cards for returning customers. Part of Checkout v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-121",
+     "fields": {
+      "summary": "Checkout v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-124",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-124",
+   "fields": {
+    "summary": "Apple Pay button on checkout",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-02T13:45:00.000+0000",
+    "resolutiondate": "2026-10-16T17:55:00.000+0000",
+    "assignee": {
+     "accountId": "acc-aokafor",
+     "displayName": "Ada Okafor"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Checkout v2"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Apple Pay button on checkout. Part of Checkout v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-121",
+     "fields": {
+      "summary": "Checkout v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-125",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-125",
+   "fields": {
+    "summary": "Feature flag for checkout v2 rollout",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-11T10:30:00.000+0000",
+    "resolutiondate": "2026-10-23T17:25:00.000+0000",
+    "assignee": {
+     "accountId": "acc-aokafor",
+     "displayName": "Ada Okafor"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Feature flag for checkout v2 rollout. Part of Checkout v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-121",
+     "fields": {
+      "summary": "Checkout v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-126",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-126",
+   "fields": {
+    "summary": "Coupon field loses focus on mobile Safari",
+    "issuetype": {
+     "name": "Bug"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-15T16:30:00.000+0000",
+    "resolutiondate": "2026-10-28T12:07:00.000+0000",
+    "assignee": {
+     "accountId": "acc-aokafor",
+     "displayName": "Ada Okafor"
+    },
+    "labels": [
+     "bug"
+    ],
+    "fixVersions": [
+     {
+      "name": "Checkout v2"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Coupon field loses focus on mobile Safari. Part of Checkout v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "parent": {
+     "key": "PAY-121",
+     "fields": {
+      "summary": "Checkout v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-127",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-127",
+   "fields": {
+    "summary": "Refunds automation",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-09T12:30:00.000+0000",
+    "resolutiondate": "2026-11-20T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-priya-r",
+     "displayName": "Priya Raman"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Refunds Automation."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-11-20"
+   }
+  },
+  {
+   "key": "PAY-128",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-128",
+   "fields": {
+    "summary": "Automatic refunds for failed shipments",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-05T18:53:00.000+0000",
+    "resolutiondate": "2026-10-20T14:30:00.000+0000",
+    "assignee": {
+     "accountId": "acc-mchen",
+     "displayName": "Mei Chen"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Automatic refunds for failed shipments. Part of Refunds Automation."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-127",
+     "fields": {
+      "summary": "Refunds Automation",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-129",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-129",
+   "fields": {
+    "summary": "Refund retries can double-charge customers",
+    "issuetype": {
+     "name": "Bug"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-18T18:57:00.000+0000",
+    "resolutiondate": "2026-10-26T13:01:00.000+0000",
+    "assignee": {
+     "accountId": "acc-aokafor",
+     "displayName": "Ada Okafor"
+    },
+    "labels": [
+     "bug"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Refund retries can double-charge customers. Part of Refunds Automation."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "parent": {
+     "key": "PAY-127",
+     "fields": {
+      "summary": "Refunds Automation",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-130",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-130",
+   "fields": {
+    "summary": "Refund status webhook for merchants",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-18T17:26:00.000+0000",
+    "resolutiondate": "2026-11-02T18:42:00.000+0000",
+    "assignee": {
+     "accountId": "acc-priya-r",
+     "displayName": "Priya Raman"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Refund status webhook for merchants. Part of Refunds Automation."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-127",
+     "fields": {
+      "summary": "Refunds Automation",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-131",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-131",
+   "fields": {
+    "summary": "Partial refunds in admin console",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-03T11:45:00.000+0000",
+    "resolutiondate": "2026-11-10T15:50:00.000+0000",
+    "assignee": {
+     "accountId": "acc-jkowalski",
+     "displayName": "Jan Kowalski"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Partial refunds in admin console. Part of Refunds Automation."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-127",
+     "fields": {
+      "summary": "Refunds Automation",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-132",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-132",
+   "fields": {
+    "summary": "Refund reconciliation report",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-08T14:20:00.000+0000",
+    "resolutiondate": "2026-11-17T16:26:00.000+0000",
+    "assignee": {
+     "accountId": "acc-mchen",
+     "displayName": "Mei Chen"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Refund reconciliation report. Part of Refunds Automation."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PAY-127",
+     "fields": {
+      "summary": "Refunds Automation",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-133",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-133",
+   "fields": {
+    "summary": "PCI Audit 2026",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-10-30T13:17:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-jkowalski",
+     "displayName": "Jan Kowalski"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for PCI Audit 2026."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-12-18"
+   }
+  },
+  {
+   "key": "PAY-134",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-134",
+   "fields": {
+    "summary": "Rotate card vault encryption keys",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-02T15:54:00.000+0000",
+    "resolutiondate": "2026-11-10T13:17:00.000+0000",
+    "assignee": {
+     "accountId": "acc-jkowalski",
+     "displayName": "Jan Kowalski"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Rotate card vault encryption keys. Part of PCI Audit 2026."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PAY-133",
+     "fields": {
+      "summary": "PCI Audit 2026",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-135",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-135",
+   "fields": {
+    "summary": "Remove PAN from application logs",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-12T16:00:00.000+0000",
+    "resolutiondate": "2026-11-19T15:55:00.000+0000",
+    "assignee": {
+     "accountId": "acc-jkowalski",
+     "displayName": "Jan Kowalski"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "PCI Audit 2026"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Remove PAN from application logs. Part of PCI Audit 2026."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    }
+   }
+  },
+  {
+   "key": "PAY-136",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-136",
+   "fields": {
+    "summary": "Network segmentation evidence for auditors",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "In Review",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-12-01T11:00:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-mchen",
+     "displayName": "Mei Chen"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "PCI Audit 2026"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Network segmentation evidence for auditors. Part of PCI Audit 2026."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PAY-133",
+     "fields": {
+      "summary": "PCI Audit 2026",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PAY-137",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PAY-137",
+   "fields": {
+    "summary": "Tokenize stored billing addresses",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "In Review",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-12-04T12:22:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-priya-r",
+     "displayName": "Priya Raman"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "PCI Audit 2026"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tokenize stored billing addresses. Part of PCI Audit 2026."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PAY-133",
+     "fields": {
+      "summary": "PCI Audit 2026",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "isLast": true
+}

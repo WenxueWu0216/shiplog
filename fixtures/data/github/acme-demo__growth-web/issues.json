@@ -1,0 +1,253 @@
+[
+ {
+  "number": 33,
+  "title": "Intermittent 502 from health check endpoint",
+  "body": "Reported by support: intermittent 502 from health check endpoint.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/33",
+  "user": {
+   "login": "nadeyemi"
+  },
+  "assignee": {
+   "login": "egarcia"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-11-25T10:33:00Z",
+  "closed_at": "2026-11-26T10:33:00Z"
+ },
+ {
+  "number": 31,
+  "title": "Dark mode contrast issue in settings",
+  "body": "Reported by support: dark mode contrast issue in settings.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/31",
+  "user": {
+   "login": "oberg"
+  },
+  "assignee": {
+   "login": "egarcia"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-10-29T11:52:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 28,
+  "title": "Slow query on audit log page",
+  "body": "Reported by support: slow query on audit log page.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/28",
+  "user": {
+   "login": "kwong"
+  },
+  "assignee": {
+   "login": "egarcia"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-10-22T16:32:00Z",
+  "closed_at": "2026-10-23T16:32:00Z"
+ },
+ {
+  "number": 23,
+  "title": "Prices flash in wrong currency on load",
+  "body": "Prices flash in wrong currency on load.\n\nPart of Pricing Page Experiments.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/23",
+  "user": {
+   "login": "kwong"
+  },
+  "assignee": {
+   "login": "egarcia"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 3,
+   "title": "Pricing Page Experiments"
+  },
+  "created_at": "2026-11-14T10:09:00Z",
+  "closed_at": "2026-11-27T18:57:00Z"
+ },
+ {
+  "number": 18,
+  "title": "Plan comparison table",
+  "body": "Plan comparison table.\n\nPart of Pricing Page Experiments.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/18",
+  "user": {
+   "login": "kwong"
+  },
+  "assignee": {
+   "login": "oberg"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": {
+   "number": 3,
+   "title": "Pricing Page Experiments"
+  },
+  "created_at": "2026-11-05T13:50:00Z",
+  "closed_at": "2026-11-11T11:53:00Z"
+ },
+ {
+  "number": 14,
+  "title": "Referral dashboard for users",
+  "body": "Referral dashboard for users.\n\nPart of Referral Program.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/14",
+  "user": {
+   "login": "oberg"
+  },
+  "assignee": {
+   "login": "egarcia"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": {
+   "number": 2,
+   "title": "Referral Program"
+  },
+  "created_at": "2026-10-27T14:55:00Z",
+  "closed_at": "2026-11-09T14:02:00Z"
+ },
+ {
+  "number": 11,
+  "title": "Referral credit applied twice on upgrade",
+  "body": "Referral credit applied twice on upgrade.\n\nPart of Referral Program.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/11",
+  "user": {
+   "login": "kwong"
+  },
+  "assignee": {
+   "login": "oberg"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 2,
+   "title": "Referral Program"
+  },
+  "created_at": "2026-10-19T10:34:00Z",
+  "closed_at": "2026-11-02T18:22:00Z"
+ },
+ {
+  "number": 4,
+  "title": "Signup form rejects plus-addressed emails",
+  "body": "Signup form rejects plus-addressed emails.\n\nPart of Onboarding Redesign.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/4",
+  "user": {
+   "login": "kwong"
+  },
+  "assignee": {
+   "login": "nadeyemi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Onboarding Redesign"
+  },
+  "created_at": "2026-10-03T17:45:00Z",
+  "closed_at": "2026-10-13T13:50:00Z"
+ },
+ {
+  "number": 3,
+  "title": "Offer workspace templates during signup",
+  "body": "Offer workspace templates during signup.\n\nCloses #2",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/3",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "oberg/offer-workspace-templates-during-signup"
+  },
+  "milestone": null,
+  "created_at": "2026-10-04T06:50:00Z",
+  "merged_at": "2026-10-08T11:50:00Z",
+  "closed_at": "2026-10-08T11:50:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/growth-web/pull/3"
+  },
+  "labels": [],
+  "assignee": null
+ },
+ {
+  "number": 2,
+  "title": "Workspace templates during signup",
+  "body": "Workspace templates during signup.\n\nPart of Onboarding Redesign.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/issues/2",
+  "user": {
+   "login": "egarcia"
+  },
+  "assignee": {
+   "login": "oberg"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Onboarding Redesign"
+  },
+  "created_at": "2026-09-24T17:39:00Z",
+  "closed_at": "2026-10-08T11:50:00Z"
+ },
+ {
+  "number": 1,
+  "title": "Build three-step onboarding wizard",
+  "body": "Build three-step onboarding wizard.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/growth-web/pull/1",
+  "user": {
+   "login": "oberg"
+  },
+  "head": {
+   "ref": "feature/GRW-120-build-three-step-onboarding-wizard"
+  },
+  "milestone": null,
+  "created_at": "2026-09-28T11:55:00Z",
+  "merged_at": "2026-09-30T15:55:00Z",
+  "closed_at": "2026-09-30T15:55:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/growth-web/pull/1"
+  },
+  "labels": [],
+  "assignee": null
+ }
+]

@@ -1,0 +1,223 @@
+[
+ {
+  "number": 16,
+  "title": "Export network policy evidence bundle",
+  "body": "Implements PAY-136.\n\nPart of PCI Audit 2026.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/16",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/export-network-policy-evidence-bundle"
+  },
+  "milestone": null,
+  "created_at": "2026-12-04T13:22:00Z",
+  "merged_at": null,
+  "closed_at": null
+ },
+ {
+  "number": 15,
+  "title": "Add access review export script",
+  "body": "Add access review export script.\n\nCloses #14",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/15",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/add-access-review-export-script"
+  },
+  "milestone": null,
+  "created_at": "2026-11-23T06:16:00Z",
+  "merged_at": "2026-11-27T11:16:00Z",
+  "closed_at": "2026-11-27T11:16:00Z"
+ },
+ {
+  "number": 13,
+  "title": "Redact card numbers in request logs",
+  "body": "Redact card numbers in request logs.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/13",
+  "user": {
+   "login": "jkowalski"
+  },
+  "head": {
+   "ref": "feature/PAY-135-redact-card-numbers-in-request-logs"
+  },
+  "milestone": null,
+  "created_at": "2026-11-18T11:55:00Z",
+  "merged_at": "2026-11-19T15:55:00Z",
+  "closed_at": "2026-11-19T15:55:00Z"
+ },
+ {
+  "number": 12,
+  "title": "Automate card vault key rotation",
+  "body": "Implements PAY-134.\n\nPart of PCI Audit 2026.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/12",
+  "user": {
+   "login": "jkowalski"
+  },
+  "head": {
+   "ref": "jkowalski/automate-card-vault-key-rotation"
+  },
+  "milestone": null,
+  "created_at": "2026-11-07T13:17:00Z",
+  "merged_at": "2026-11-10T13:17:00Z",
+  "closed_at": "2026-11-10T13:17:00Z"
+ },
+ {
+  "number": 11,
+  "title": "Add daily refund reconciliation job",
+  "body": "Implements PAY-132.\n\nPart of Refunds Automation.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/11",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/add-daily-refund-reconciliation-job"
+  },
+  "milestone": null,
+  "created_at": "2026-11-13T11:26:00Z",
+  "merged_at": "2026-11-17T16:26:00Z",
+  "closed_at": "2026-11-17T16:26:00Z"
+ },
+ {
+  "number": 10,
+  "title": "Backfill refund reason codes migration",
+  "body": "Backfill refund reason codes migration.\n\nResolves acme-demo/checkout-web#9",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/10",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/backfill-refund-reason-codes-migration"
+  },
+  "milestone": null,
+  "created_at": "2026-11-03T07:48:00Z",
+  "merged_at": "2026-11-06T11:48:00Z",
+  "closed_at": "2026-11-06T11:48:00Z"
+ },
+ {
+  "number": 8,
+  "title": "PAY-128: Trigger automatic refunds on failed shipment events",
+  "body": "Trigger automatic refunds on failed shipment events.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/8",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/trigger-automatic-refunds-on-failed-ship"
+  },
+  "milestone": null,
+  "created_at": "2026-10-19T11:30:00Z",
+  "merged_at": "2026-10-20T14:30:00Z",
+  "closed_at": "2026-10-20T14:30:00Z"
+ },
+ {
+  "number": 7,
+  "title": "Add order summary sidebar component",
+  "body": "Add order summary sidebar component.\n\nCloses acme-demo/checkout-web#6",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/7",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/add-order-summary-sidebar-component"
+  },
+  "milestone": null,
+  "created_at": "2026-10-31T15:58:00Z",
+  "merged_at": "2026-11-02T16:58:00Z",
+  "closed_at": "2026-11-02T16:58:00Z"
+ },
+ {
+  "number": 5,
+  "title": "Fix coupon input focus on mobile Safari",
+  "body": "Fix coupon input focus on mobile Safari.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/5",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "feature/PAY-126-fix-coupon-input-focus-on-mobile-safari"
+  },
+  "milestone": null,
+  "created_at": "2026-10-25T09:07:00Z",
+  "merged_at": "2026-10-28T12:07:00Z",
+  "closed_at": "2026-10-28T12:07:00Z"
+ },
+ {
+  "number": 4,
+  "title": "Add tests for add Apple Pay button to checkout",
+  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/4",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "aokafor/add-tests-for-add-apple-pay-button-to-ch"
+  },
+  "milestone": null,
+  "created_at": "2026-10-15T13:55:00Z",
+  "merged_at": "2026-10-18T17:55:00Z",
+  "closed_at": "2026-10-18T17:55:00Z"
+ },
+ {
+  "number": 3,
+  "title": "Add Apple Pay button to checkout",
+  "body": "Add Apple Pay button to checkout.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/3",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "feature/PAY-124-add-apple-pay-button-to-checkout"
+  },
+  "milestone": null,
+  "created_at": "2026-10-15T16:55:00Z",
+  "merged_at": "2026-10-16T17:55:00Z",
+  "closed_at": "2026-10-16T17:55:00Z"
+ },
+ {
+  "number": 2,
+  "title": "Add tests for build single-page checkout layout",
+  "body": "Follow-up.\n\nPart of Checkout v2.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/2",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/add-tests-for-build-single-page-checkout"
+  },
+  "milestone": null,
+  "created_at": "2026-09-28T07:58:00Z",
+  "merged_at": "2026-10-01T11:58:00Z",
+  "closed_at": "2026-10-01T11:58:00Z"
+ },
+ {
+  "number": 1,
+  "title": "Build single-page checkout layout",
+  "body": "Implements PAY-122.\n\nPart of Checkout v2.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/pull/1",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/build-single-page-checkout-layout"
+  },
+  "milestone": null,
+  "created_at": "2026-09-29T05:58:00Z",
+  "merged_at": "2026-09-30T11:58:00Z",
+  "closed_at": "2026-09-30T11:58:00Z"
+ }
+]

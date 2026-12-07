@@ -1,0 +1,758 @@
+[
+ {
+  "sha": "406705076c21a8d6578a628f6f6894cc48be1fa6",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/406705076c21a8d6578a628f6f6894cc48be1fa6",
+  "commit": {
+   "message": "MOB-137 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-12-03T17:35:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "56aeeb42207c9f6ca01235b86a643531b7daea11",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/56aeeb42207c9f6ca01235b86a643531b7daea11",
+  "commit": {
+   "message": "Fix timezone shown as UTC in email receipts",
+   "author": {
+    "name": "hkim",
+    "date": "2026-11-29T11:39:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "ee216a55a93e0f6facdcdb5f84ac2e3068cacfe6",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/ee216a55a93e0f6facdcdb5f84ac2e3068cacfe6",
+  "commit": {
+   "message": "Address review feedback on migrate push sender to FCM HTTP v1",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-26T20:41:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "dbc91d049f1f2193050842f57487a00c7b951593",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/dbc91d049f1f2193050842f57487a00c7b951593",
+  "commit": {
+   "message": "Address review feedback on migrate push sender to FCM HTTP v1",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-26T15:41:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "6c6fba96d974fec54003ff33280da853a12e6df3",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/6c6fba96d974fec54003ff33280da853a12e6df3",
+  "commit": {
+   "message": "Migrate push sender to FCM HTTP v1",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-26T10:41:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "773c2b1ad72f537c4bfc3a30aa5122f77f6323a3",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/773c2b1ad72f537c4bfc3a30aa5122f77f6323a3",
+  "commit": {
+   "message": "Address review feedback on update README setup steps",
+   "author": {
+    "name": "hkim",
+    "date": "2026-11-21T04:15:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "90048542b2258e5777cc40da521858f4d73c8a36",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/90048542b2258e5777cc40da521858f4d73c8a36",
+  "commit": {
+   "message": "Address review feedback on update README setup steps",
+   "author": {
+    "name": "hkim",
+    "date": "2026-11-20T23:15:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "290d2ec301b0fb6abc0e0865dce58d7d997f7df0",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/290d2ec301b0fb6abc0e0865dce58d7d997f7df0",
+  "commit": {
+   "message": "Update README setup steps",
+   "author": {
+    "name": "hkim",
+    "date": "2026-11-20T18:15:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "23abac2ed3b9cd983bf2f1086b46159a43b5e670",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/23abac2ed3b9cd983bf2f1086b46159a43b5e670",
+  "commit": {
+   "message": "MOB-136 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-19T10:35:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "9571623cb33858a1a445f305c628087de0aadaba",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/9571623cb33858a1a445f305c628087de0aadaba",
+  "commit": {
+   "message": "Address review feedback on add tests for add notification preferences screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-16T19:17:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "e14cbde5a7094548b8e3621baafb37173a8335f8",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/e14cbde5a7094548b8e3621baafb37173a8335f8",
+  "commit": {
+   "message": "Address review feedback on add tests for add notification preferences screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-16T14:17:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "679b4bbabcfd527b9a8ca89141d8bf61244dd37f",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/679b4bbabcfd527b9a8ca89141d8bf61244dd37f",
+  "commit": {
+   "message": "Add notification preferences screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-16T11:17:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "d89308826bd0cd12a5aef8a6bfc5056e96619afb",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/d89308826bd0cd12a5aef8a6bfc5056e96619afb",
+  "commit": {
+   "message": "Add tests for add notification preferences screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-16T09:17:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "42db5b4b6c7be37e5625e67151b315ec4b61b0fd",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/42db5b4b6c7be37e5625e67151b315ec4b61b0fd",
+  "commit": {
+   "message": "Address review feedback on add tests for prefetch order thumbnails for offline use",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-11T19:44:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "347a7325a5753d8bc1e299a3cabe5e52190d78d3",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/347a7325a5753d8bc1e299a3cabe5e52190d78d3",
+  "commit": {
+   "message": "Address review feedback on add tests for prefetch order thumbnails for offline use",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-11T14:44:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "21f5986819918b8a7a243b324990c224a1dbbd89",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/21f5986819918b8a7a243b324990c224a1dbbd89",
+  "commit": {
+   "message": "Add tests for prefetch order thumbnails for offline use",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-11T09:44:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "4c22b1f4bbb910474d56c5aecb7dc45a25f83e61",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/4c22b1f4bbb910474d56c5aecb7dc45a25f83e61",
+  "commit": {
+   "message": "Address review feedback on add rich push notification service extension",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-09T23:46:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "fbdc773b26a55215625d165b3207d5a31a04f280",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/fbdc773b26a55215625d165b3207d5a31a04f280",
+  "commit": {
+   "message": "Address review feedback on add rich push notification service extension",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-09T18:46:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "a86c1fcff65ee8fc2a23534a1a0ffed5feb36d43",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/a86c1fcff65ee8fc2a23534a1a0ffed5feb36d43",
+  "commit": {
+   "message": "Add rich push notification service extension",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-09T13:46:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "1caa0c48340252a634aa4a203f1fb2411b6bf273",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/1caa0c48340252a634aa4a203f1fb2411b6bf273",
+  "commit": {
+   "message": "Address review feedback on prefetch order thumbnails for offline use",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-07T19:44:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "62438362f1bf55edb6143f78ea16b18fc17a4f81",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/62438362f1bf55edb6143f78ea16b18fc17a4f81",
+  "commit": {
+   "message": "Address review feedback on prefetch order thumbnails for offline use",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-07T14:44:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "de27a24ee134f9f810e1fec9aa069dd3e42af0ad",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/de27a24ee134f9f810e1fec9aa069dd3e42af0ad",
+  "commit": {
+   "message": "Prefetch order thumbnails for offline use",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-11-07T09:44:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "a4880c457646cf5755848bff204546433b246b47",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/a4880c457646cf5755848bff204546433b246b47",
+  "commit": {
+   "message": "Address review feedback on fix launch crash with largest Dynamic Type",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-11-06T17:22:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "9444785741d8b452c5ffd933b06653507055114e",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/9444785741d8b452c5ffd933b06653507055114e",
+  "commit": {
+   "message": "Fix launch crash with largest Dynamic Type",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-11-06T12:22:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "3bcb9bcea17870d5e24c6c60fb7f36ee611a245e",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/3bcb9bcea17870d5e24c6c60fb7f36ee611a245e",
+  "commit": {
+   "message": "Address review feedback on adopt iOS 19 notification permission flow",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-04T21:31:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "9c09119a2afc54b088d66a76caab2b8d67093677",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/9c09119a2afc54b088d66a76caab2b8d67093677",
+  "commit": {
+   "message": "Address review feedback on update CI cache key",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-04T18:54:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "2bcd85d2804dffe88b80fd3ae6b6122f6d956563",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/2bcd85d2804dffe88b80fd3ae6b6122f6d956563",
+  "commit": {
+   "message": "Address review feedback on adopt iOS 19 notification permission flow",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-04T16:31:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "e772436e3562efe92715818dc8ee3c6e58b08f1f",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/e772436e3562efe92715818dc8ee3c6e58b08f1f",
+  "commit": {
+   "message": "Update CI cache key",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-04T13:54:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "4360c66a4d9aa69634c411c35f381d790671ce23",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/4360c66a4d9aa69634c411c35f381d790671ce23",
+  "commit": {
+   "message": "Adopt iOS 19 notification permission flow",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-11-04T11:31:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "075b058bb363af43244fbafcfa376a6e5848fc64",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/075b058bb363af43244fbafcfa376a6e5848fc64",
+  "commit": {
+   "message": "Add tests for track offline mode analytics events",
+   "author": {
+    "name": "hkim",
+    "date": "2026-11-02T15:58:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "25042c3d2bea714de929840090b13f3013eadac3",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/25042c3d2bea714de929840090b13f3013eadac3",
+  "commit": {
+   "message": "Address review feedback on track offline mode analytics events",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-31T20:58:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "95d856759f6428ef643d79f136436924ca092b18",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/95d856759f6428ef643d79f136436924ca092b18",
+  "commit": {
+   "message": "Track offline mode analytics events",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-31T15:58:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "f3a71b0035b2242702f04abfa845063a03d61cbf",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/f3a71b0035b2242702f04abfa845063a03d61cbf",
+  "commit": {
+   "message": "MOB-142 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-30T14:40:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "7f919c893b4563c7b31110c8f033b91536f784cc",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/7f919c893b4563c7b31110c8f033b91536f784cc",
+  "commit": {
+   "message": "Address review feedback on fix keyboard inset on checkout screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-10-25T20:33:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "d0b3a17548a2835428ad5dc9f1a1750093f84ade",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/d0b3a17548a2835428ad5dc9f1a1750093f84ade",
+  "commit": {
+   "message": "Address review feedback on fix keyboard inset on checkout screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-10-25T15:33:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "42b50c7c83e03b8dd4f3318ef50b7e1d58e1290d",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/42b50c7c83e03b8dd4f3318ef50b7e1d58e1290d",
+  "commit": {
+   "message": "Fix keyboard inset on checkout screen",
+   "author": {
+    "name": "dpatel",
+    "date": "2026-10-25T10:33:00Z"
+   }
+  },
+  "author": {
+   "login": "dpatel"
+  }
+ },
+ {
+  "sha": "e1527ae43122c81553add817ea3ab6d2bf03c644",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/e1527ae43122c81553add817ea3ab6d2bf03c644",
+  "commit": {
+   "message": "Address review feedback on resolve cart sync conflicts with server-wins policy",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-24T23:17:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "28c06f25f1d7b8aa33e92723be6ed515d77b26d3",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/28c06f25f1d7b8aa33e92723be6ed515d77b26d3",
+  "commit": {
+   "message": "Address review feedback on resolve cart sync conflicts with server-wins policy",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-24T18:17:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "3c71a896e79a95aa42a785002b7604fe03e5f684",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/3c71a896e79a95aa42a785002b7604fe03e5f684",
+  "commit": {
+   "message": "Resolve cart sync conflicts with server-wins policy",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-24T13:17:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "93151cf917448971d3eca751dcbbb757b6e24482",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/93151cf917448971d3eca751dcbbb757b6e24482",
+  "commit": {
+   "message": "Address review feedback on build with iOS 19 SDK",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-20T21:58:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "3771690c90ebc2c389b28a180c5166f0b4649035",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/3771690c90ebc2c389b28a180c5166f0b4649035",
+  "commit": {
+   "message": "Build with iOS 19 SDK",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-20T16:58:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "9f94c7556db1bc287c23aa427ac3caf85200866c",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/9f94c7556db1bc287c23aa427ac3caf85200866c",
+  "commit": {
+   "message": "MOB-139 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-10-14T12:41:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "9cf99a99d039b9636a4d76e6a43dede7a5c8e5c5",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/9cf99a99d039b9636a4d76e6a43dede7a5c8e5c5",
+  "commit": {
+   "message": "Address review feedback on add tests for queue cart mutations while offline",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-14T00:38:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "81c75baba48792c59bab534084ac8fe63313a101",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/81c75baba48792c59bab534084ac8fe63313a101",
+  "commit": {
+   "message": "Add tests for queue cart mutations while offline",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-13T19:38:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "fb9ebfb840e898f2affcd247604b4496b44678f9",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/fb9ebfb840e898f2affcd247604b4496b44678f9",
+  "commit": {
+   "message": "Address review feedback on remove dead feature flags",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-13T18:18:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "4475ee533aff076fd9c57c3cc89994cc5ad0a51c",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/4475ee533aff076fd9c57c3cc89994cc5ad0a51c",
+  "commit": {
+   "message": "Remove dead feature flags",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-13T13:18:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "ecd87a48bfe95413e42a872f55e4615b1f8e6521",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/ecd87a48bfe95413e42a872f55e4615b1f8e6521",
+  "commit": {
+   "message": "Address review feedback on debounce offline banner on reconnect",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-12T03:04:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "09eff2b4a4de7a8d3b77cbb442ecdcf91af3bda5",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/09eff2b4a4de7a8d3b77cbb442ecdcf91af3bda5",
+  "commit": {
+   "message": "Address review feedback on debounce offline banner on reconnect",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-11T22:04:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "ff21dd5a39d7c1402ce678fe73d63426a7d0e597",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/ff21dd5a39d7c1402ce678fe73d63426a7d0e597",
+  "commit": {
+   "message": "Debounce offline banner on reconnect",
+   "author": {
+    "name": "hkim",
+    "date": "2026-10-11T17:04:00Z"
+   }
+  },
+  "author": {
+   "login": "hkim"
+  }
+ },
+ {
+  "sha": "1adbe533c7642bdee967ebdb0ef1f01228c26bb2",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/1adbe533c7642bdee967ebdb0ef1f01228c26bb2",
+  "commit": {
+   "message": "Queue cart mutations while offline",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-08T19:38:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "e486737d8ff4ef93d2253c87a51b453f0e5e928c",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/e486737d8ff4ef93d2253c87a51b453f0e5e928c",
+  "commit": {
+   "message": "Address review feedback on cache order history in local SQLite store",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-02T02:23:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "02f1679ef7962f8343a538c4cfc3160166e6626d",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/02f1679ef7962f8343a538c4cfc3160166e6626d",
+  "commit": {
+   "message": "Address review feedback on cache order history in local SQLite store",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-01T21:23:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ },
+ {
+  "sha": "edee65ef2119c05c2a1edb8c36467838764d4529",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/edee65ef2119c05c2a1edb8c36467838764d4529",
+  "commit": {
+   "message": "MOB-141 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "sokoro",
+    "date": "2026-10-01T17:14:00Z"
+   }
+  },
+  "author": {
+   "login": "sokoro"
+  }
+ },
+ {
+  "sha": "450f002ac83b6269aa5c6817df0c92b9250a82a2",
+  "html_url": "https://github.com/acme-demo/mobile-app/commit/450f002ac83b6269aa5c6817df0c92b9250a82a2",
+  "commit": {
+   "message": "Cache order history in local SQLite store",
+   "author": {
+    "name": "lmartin",
+    "date": "2026-10-01T16:23:00Z"
+   }
+  },
+  "author": {
+   "login": "lmartin"
+  }
+ }
+]

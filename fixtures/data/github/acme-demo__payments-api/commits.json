@@ -1,0 +1,198 @@
+[
+ {
+  "sha": "3b3bf4bf5d7cfed1b40de56d1cd86fc1e3096619",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/3b3bf4bf5d7cfed1b40de56d1cd86fc1e3096619",
+  "commit": {
+   "message": "Fix flaky integration test for webhooks (#17)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-12-01T16:17:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "047b2c107912ef4aefae5d4e15fa8b65fa6672cd",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/047b2c107912ef4aefae5d4e15fa8b65fa6672cd",
+  "commit": {
+   "message": "Update README setup steps (#15)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-11-25T14:29:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "7c5d42dc0f877ae37b7fec4b03312ead222930ae",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/7c5d42dc0f877ae37b7fec4b03312ead222930ae",
+  "commit": {
+   "message": "PAY-132 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "jkowalski",
+    "date": "2026-11-18T13:39:00Z"
+   }
+  },
+  "author": {
+   "login": "jkowalski"
+  }
+ },
+ {
+  "sha": "e91457db7aa068f113a5397f61ef7bd1d874bc79",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/e91457db7aa068f113a5397f61ef7bd1d874bc79",
+  "commit": {
+   "message": "Update CI cache key (#14)",
+   "author": {
+    "name": "mchen",
+    "date": "2026-11-12T14:51:00Z"
+   }
+  },
+  "author": {
+   "login": "mchen"
+  }
+ },
+ {
+  "sha": "b4d19ec12955d6f03945336bd51b1815aaf719f3",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/b4d19ec12955d6f03945336bd51b1815aaf719f3",
+  "commit": {
+   "message": "Support partial refunds in admin console (#10)",
+   "author": {
+    "name": "jkowalski",
+    "date": "2026-11-10T15:50:00Z"
+   }
+  },
+  "author": {
+   "login": "jkowalski"
+  }
+ },
+ {
+  "sha": "81f98b521905d591c5b2e75a0acd8be146e40990",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/81f98b521905d591c5b2e75a0acd8be146e40990",
+  "commit": {
+   "message": "Add tests for publish refund.status webhook events (#9)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-11-05T18:42:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "8e752fdf1ece615db9a6442e9e7d6b377936d536",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/8e752fdf1ece615db9a6442e9e7d6b377936d536",
+  "commit": {
+   "message": "Publish refund.status webhook events (#8)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-11-02T18:42:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "e8f6e0bd0f977044218e0b7bd58dcdb46b446806",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/e8f6e0bd0f977044218e0b7bd58dcdb46b446806",
+  "commit": {
+   "message": "Add tests for add idempotency keys to refund retries (#7)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-27T13:01:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "3606defcdfb85c0dd37ee91531dec4f4df2a8b79",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/3606defcdfb85c0dd37ee91531dec4f4df2a8b79",
+  "commit": {
+   "message": "Add idempotency keys to refund retries (#6)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-26T13:01:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "f4998d7c4093f6dea268aa872607679d6050914a",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/f4998d7c4093f6dea268aa872607679d6050914a",
+  "commit": {
+   "message": "Add checkout_v2 rollout flag (#5)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-23T17:25:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "e22571594720771f8ca8181166d2287672fdf202",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/e22571594720771f8ca8181166d2287672fdf202",
+  "commit": {
+   "message": "Add tests for fix tax total refresh on address change (#4)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-13T16:38:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "9c6539382b0537e65affb2297631a992f0ce5835",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/9c6539382b0537e65affb2297631a992f0ce5835",
+  "commit": {
+   "message": "Fix tax total refresh on address change (#3)",
+   "author": {
+    "name": "aokafor",
+    "date": "2026-10-12T16:38:00Z"
+   }
+  },
+  "author": {
+   "login": "aokafor"
+  }
+ },
+ {
+  "sha": "ca02135e92b1d3f28ede0d7ac3baea9e13deef86",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/ca02135e92b1d3f28ede0d7ac3baea9e13deef86",
+  "commit": {
+   "message": "Add saved card selection to checkout (#1)",
+   "author": {
+    "name": "priya-r",
+    "date": "2026-10-05T18:23:00Z"
+   }
+  },
+  "author": {
+   "login": "priya-r"
+  }
+ },
+ {
+  "sha": "c8b6eaffb74b589be48e9e02a854c83427be9ab1",
+  "html_url": "https://github.com/acme-demo/payments-api/commit/c8b6eaffb74b589be48e9e02a854c83427be9ab1",
+  "commit": {
+   "message": "PAY-136 hotfix: tune timeout for upstream calls",
+   "author": {
+    "name": "mchen",
+    "date": "2026-10-02T17:54:00Z"
+   }
+  },
+  "author": {
+   "login": "mchen"
+  }
+ }
+]

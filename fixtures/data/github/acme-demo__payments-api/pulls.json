@@ -1,0 +1,240 @@
+[
+ {
+  "number": 18,
+  "title": "Experiment: switch JSON encoder",
+  "body": "Trying orjson; closing, gains were small.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/18",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/orjson-experiment"
+  },
+  "milestone": null,
+  "created_at": "2026-10-13T14:00:00Z",
+  "merged_at": null,
+  "closed_at": "2026-10-15T14:00:00Z"
+ },
+ {
+  "number": 17,
+  "title": "Fix flaky integration test for webhooks",
+  "body": "Fixes #16",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/17",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/fix-flaky-integration-test-for-webhooks"
+  },
+  "milestone": null,
+  "created_at": "2026-11-28T14:17:00Z",
+  "merged_at": "2026-12-01T16:17:00Z",
+  "closed_at": "2026-12-01T16:17:00Z"
+ },
+ {
+  "number": 15,
+  "title": "Update README setup steps",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/15",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/update-readme-setup-steps"
+  },
+  "milestone": null,
+  "created_at": "2026-11-21T11:29:00Z",
+  "merged_at": "2026-11-25T14:29:00Z",
+  "closed_at": "2026-11-25T14:29:00Z"
+ },
+ {
+  "number": 14,
+  "title": "Update CI cache key",
+  "body": "Routine maintenance.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/14",
+  "user": {
+   "login": "mchen"
+  },
+  "head": {
+   "ref": "mchen/update-ci-cache-key"
+  },
+  "milestone": null,
+  "created_at": "2026-11-11T08:51:00Z",
+  "merged_at": "2026-11-12T14:51:00Z",
+  "closed_at": "2026-11-12T14:51:00Z"
+ },
+ {
+  "number": 11,
+  "title": "Tokenize billing addresses at rest",
+  "body": "Tokenize billing addresses at rest.\n\nTesting: unit + staging.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/11",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "feature/PAY-137-tokenize-billing-addresses-at-rest"
+  },
+  "milestone": null,
+  "created_at": "2026-12-06T14:00:00Z",
+  "merged_at": null,
+  "closed_at": null
+ },
+ {
+  "number": 10,
+  "title": "Support partial refunds in admin console",
+  "body": "Implements PAY-131.\n\nPart of Refunds Automation.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/10",
+  "user": {
+   "login": "jkowalski"
+  },
+  "head": {
+   "ref": "jkowalski/support-partial-refunds-in-admin-console"
+  },
+  "milestone": null,
+  "created_at": "2026-11-08T10:50:00Z",
+  "merged_at": "2026-11-10T15:50:00Z",
+  "closed_at": "2026-11-10T15:50:00Z"
+ },
+ {
+  "number": 9,
+  "title": "Add tests for publish refund.status webhook events",
+  "body": "Follow-up.\n\nPart of Refunds Automation.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/9",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/add-tests-for-publish-refund-status-webh"
+  },
+  "milestone": null,
+  "created_at": "2026-11-01T12:42:00Z",
+  "merged_at": "2026-11-05T18:42:00Z",
+  "closed_at": "2026-11-05T18:42:00Z"
+ },
+ {
+  "number": 8,
+  "title": "Publish refund.status webhook events",
+  "body": "Implements PAY-130.\n\nPart of Refunds Automation.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/8",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "priya-r/publish-refund-status-webhook-events"
+  },
+  "milestone": null,
+  "created_at": "2026-10-31T14:42:00Z",
+  "merged_at": "2026-11-02T18:42:00Z",
+  "closed_at": "2026-11-02T18:42:00Z"
+ },
+ {
+  "number": 7,
+  "title": "Add tests for add idempotency keys to refund retries",
+  "body": "Follow-up.\n\nPart of Refunds Automation.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/7",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "aokafor/add-tests-for-add-idempotency-keys-to-re"
+  },
+  "milestone": null,
+  "created_at": "2026-10-24T09:01:00Z",
+  "merged_at": "2026-10-27T13:01:00Z",
+  "closed_at": "2026-10-27T13:01:00Z"
+ },
+ {
+  "number": 6,
+  "title": "Add idempotency keys to refund retries",
+  "body": "Implements PAY-129.\n\nPart of Refunds Automation.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/6",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "aokafor/add-idempotency-keys-to-refund-retries"
+  },
+  "milestone": null,
+  "created_at": "2026-10-23T12:01:00Z",
+  "merged_at": "2026-10-26T13:01:00Z",
+  "closed_at": "2026-10-26T13:01:00Z"
+ },
+ {
+  "number": 5,
+  "title": "Add checkout_v2 rollout flag",
+  "body": "Add checkout_v2 rollout flag.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/5",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "feature/PAY-125-add-checkout-v2-rollout-flag"
+  },
+  "milestone": null,
+  "created_at": "2026-10-22T15:25:00Z",
+  "merged_at": "2026-10-23T17:25:00Z",
+  "closed_at": "2026-10-23T17:25:00Z"
+ },
+ {
+  "number": 4,
+  "title": "Add tests for fix tax total refresh on address change",
+  "body": "Follow-up.\n\nRefs #2",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/4",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "aokafor/add-tests-for-fix-tax-total-refresh-on-a"
+  },
+  "milestone": null,
+  "created_at": "2026-10-11T10:38:00Z",
+  "merged_at": "2026-10-13T16:38:00Z",
+  "closed_at": "2026-10-13T16:38:00Z"
+ },
+ {
+  "number": 3,
+  "title": "Fix tax total refresh on address change",
+  "body": "Fix tax total refresh on address change.\n\nFixes #2",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/3",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "aokafor/fix-tax-total-refresh-on-address-change"
+  },
+  "milestone": null,
+  "created_at": "2026-10-11T16:38:00Z",
+  "merged_at": "2026-10-12T16:38:00Z",
+  "closed_at": "2026-10-12T16:38:00Z"
+ },
+ {
+  "number": 1,
+  "title": "Add saved card selection to checkout",
+  "body": "Add saved card selection to checkout.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/1",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "feature/PAY-123-add-saved-card-selection-to-checkout"
+  },
+  "milestone": null,
+  "created_at": "2026-10-01T16:23:00Z",
+  "merged_at": "2026-10-05T18:23:00Z",
+  "closed_at": "2026-10-05T18:23:00Z"
+ }
+]

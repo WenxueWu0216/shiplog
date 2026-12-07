@@ -1,0 +1,133 @@
+[
+ {
+  "number": 16,
+  "title": "Flaky integration test for webhooks",
+  "body": "Reported by support: flaky integration test for webhooks.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/issues/16",
+  "user": {
+   "login": "mchen"
+  },
+  "assignee": {
+   "login": "mchen"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-11-27T16:17:00Z",
+  "closed_at": "2026-12-01T16:17:00Z"
+ },
+ {
+  "number": 13,
+  "title": "Dark mode contrast issue in settings",
+  "body": "Reported by support: dark mode contrast issue in settings.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/payments-api/issues/13",
+  "user": {
+   "login": "aokafor"
+  },
+  "assignee": {
+   "login": "mchen"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-10-26T11:40:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 12,
+  "title": "Slow query on audit log page",
+  "body": "Reported by support: slow query on audit log page.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/payments-api/issues/12",
+  "user": {
+   "login": "priya-r"
+  },
+  "assignee": {
+   "login": "mchen"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-10-12T17:40:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 3,
+  "title": "Fix tax total refresh on address change",
+  "body": "Fix tax total refresh on address change.\n\nFixes #2",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/3",
+  "user": {
+   "login": "aokafor"
+  },
+  "head": {
+   "ref": "aokafor/fix-tax-total-refresh-on-address-change"
+  },
+  "milestone": null,
+  "created_at": "2026-10-11T16:38:00Z",
+  "merged_at": "2026-10-12T16:38:00Z",
+  "closed_at": "2026-10-12T16:38:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/payments-api/pull/3"
+  },
+  "labels": [],
+  "assignee": null
+ },
+ {
+  "number": 2,
+  "title": "Tax total not refreshed after address change",
+  "body": "Tax total not refreshed after address change.\n\nPart of Checkout v2.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/issues/2",
+  "user": {
+   "login": "jkowalski"
+  },
+  "assignee": {
+   "login": "aokafor"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Checkout v2"
+  },
+  "created_at": "2026-09-29T18:51:00Z",
+  "closed_at": "2026-10-12T16:38:00Z"
+ },
+ {
+  "number": 1,
+  "title": "Add saved card selection to checkout",
+  "body": "Add saved card selection to checkout.\n\nTesting: unit + staging.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/payments-api/pull/1",
+  "user": {
+   "login": "priya-r"
+  },
+  "head": {
+   "ref": "feature/PAY-123-add-saved-card-selection-to-checkout"
+  },
+  "milestone": null,
+  "created_at": "2026-10-01T16:23:00Z",
+  "merged_at": "2026-10-05T18:23:00Z",
+  "closed_at": "2026-10-05T18:23:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/payments-api/pull/1"
+  },
+  "labels": [],
+  "assignee": null
+ }
+]

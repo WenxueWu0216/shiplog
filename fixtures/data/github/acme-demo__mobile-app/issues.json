@@ -1,0 +1,304 @@
+[
+ {
+  "number": 33,
+  "title": "Timezone shown as UTC in email receipts",
+  "body": "Reported by support: timezone shown as utc in email receipts.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/33",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "hkim"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-11-30T09:39:00Z",
+  "closed_at": "2026-12-01T09:39:00Z"
+ },
+ {
+  "number": 28,
+  "title": "Duplicate push for order shipped event",
+  "body": "Duplicate push for order shipped event.\n\nPart of Push Notifications v2.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/28",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "lmartin"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 3,
+   "title": "Push Notifications v2"
+  },
+  "created_at": "2026-12-01T12:43:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 26,
+  "title": "Deep links from notifications",
+  "body": "Deep links from notifications.\n\nPart of Push Notifications v2.",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/26",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "hkim"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-12-02T15:53:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 22,
+  "title": "Notification preferences screen",
+  "body": "Notification preferences screen.\n\nPart of Push Notifications v2.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/22",
+  "user": {
+   "login": "hkim"
+  },
+  "assignee": {
+   "login": "dpatel"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": {
+   "number": 3,
+   "title": "Push Notifications v2"
+  },
+  "created_at": "2026-11-10T15:29:00Z",
+  "closed_at": "2026-11-19T12:17:00Z"
+ },
+ {
+  "number": 19,
+  "title": "Crash on launch with Dynamic Type XXL",
+  "body": "Crash on launch with Dynamic Type XXL.\n\nPart of iOS 19 Support.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/19",
+  "user": {
+   "login": "hkim"
+  },
+  "assignee": {
+   "login": "lmartin"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 2,
+   "title": "iOS 19 Support"
+  },
+  "created_at": "2026-10-25T14:33:00Z",
+  "closed_at": "2026-11-09T11:22:00Z"
+ },
+ {
+  "number": 16,
+  "title": "Keyboard covers checkout button on iOS 19",
+  "body": "Keyboard covers checkout button on iOS 19.\n\nPart of iOS 19 Support.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/16",
+  "user": {
+   "login": "hkim"
+  },
+  "assignee": {
+   "login": "dpatel"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 2,
+   "title": "iOS 19 Support"
+  },
+  "created_at": "2026-10-18T13:48:00Z",
+  "closed_at": "2026-10-27T11:33:00Z"
+ },
+ {
+  "number": 14,
+  "title": "Build with Xcode 18 and iOS 19 SDK",
+  "body": "Build with Xcode 18 and iOS 19 SDK.\n\nPart of iOS 19 Support.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/14",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "hkim"
+  },
+  "labels": [
+   {
+    "name": "task"
+   }
+  ],
+  "milestone": {
+   "number": 2,
+   "title": "iOS 19 Support"
+  },
+  "created_at": "2026-10-10T18:32:00Z",
+  "closed_at": "2026-10-21T16:58:00Z"
+ },
+ {
+  "number": 9,
+  "title": "Offline mode analytics events",
+  "body": "Offline mode analytics events.\n\nPart of Offline Mode.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/9",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "hkim"
+  },
+  "labels": [
+   {
+    "name": "task"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Offline Mode"
+  },
+  "created_at": "2026-10-17T17:30:00Z",
+  "closed_at": "2026-11-02T17:58:00Z"
+ },
+ {
+  "number": 6,
+  "title": "Offline banner flickers on reconnect",
+  "body": "Offline banner flickers on reconnect.\n\nPart of Offline Mode.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/6",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "hkim"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Offline Mode"
+  },
+  "created_at": "2026-10-05T09:56:00Z",
+  "closed_at": "2026-10-15T15:04:00Z"
+ },
+ {
+  "number": 4,
+  "title": "Queue cart mutations while offline",
+  "body": "Queue cart mutations while offline.\n\nCloses #3",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/pull/4",
+  "user": {
+   "login": "lmartin"
+  },
+  "head": {
+   "ref": "lmartin/queue-cart-mutations-while-offline"
+  },
+  "milestone": {
+   "number": 1,
+   "title": "Offline Mode"
+  },
+  "created_at": "2026-10-08T17:38:00Z",
+  "merged_at": "2026-10-12T18:38:00Z",
+  "closed_at": "2026-10-12T18:38:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/mobile-app/pull/4"
+  },
+  "labels": [],
+  "assignee": null
+ },
+ {
+  "number": 3,
+  "title": "Queue cart changes while offline",
+  "body": "Queue cart changes while offline.\n\nPart of Offline Mode.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/3",
+  "user": {
+   "login": "dpatel"
+  },
+  "assignee": {
+   "login": "lmartin"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": null,
+  "created_at": "2026-09-28T16:15:00Z",
+  "closed_at": "2026-10-12T18:38:00Z"
+ },
+ {
+  "number": 2,
+  "title": "Cache order history in local SQLite store",
+  "body": "Cache order history in local SQLite store.\n\nResolves #1",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/pull/2",
+  "user": {
+   "login": "lmartin"
+  },
+  "head": {
+   "ref": "lmartin/cache-order-history-in-local-sqlite-stor"
+  },
+  "milestone": null,
+  "created_at": "2026-10-01T14:23:00Z",
+  "merged_at": "2026-10-02T14:23:00Z",
+  "closed_at": "2026-10-02T14:23:00Z",
+  "pull_request": {
+   "url": "https://github.com/acme-demo/mobile-app/pull/2"
+  },
+  "labels": [],
+  "assignee": null
+ },
+ {
+  "number": 1,
+  "title": "Cache order history for offline viewing",
+  "body": "Cache order history for offline viewing.\n\nPart of Offline Mode.",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/issues/1",
+  "user": {
+   "login": "lmartin"
+  },
+  "assignee": {
+   "login": "lmartin"
+  },
+  "labels": [
+   {
+    "name": "story"
+   }
+  ],
+  "milestone": {
+   "number": 1,
+   "title": "Offline Mode"
+  },
+  "created_at": "2026-09-17T16:10:00Z",
+  "closed_at": "2026-10-02T14:23:00Z"
+ }
+]

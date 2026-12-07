@@ -1,0 +1,70 @@
+{
+  "teams": [
+    {
+      "key": "payments",
+      "name": "Payments",
+      "github_repos": [
+        "acme-demo/payments-api",
+        "acme-demo/checkout-web"
+      ],
+      "jira_projects": [
+        "PAY"
+      ],
+      "members": {
+        "mchen": "Mei Chen",
+        "priya-r": "Priya Raman",
+        "jkowalski": "Jan Kowalski",
+        "aokafor": "Ada Okafor"
+      }
+    },
+    {
+      "key": "platform",
+      "name": "Platform",
+      "github_repos": [
+        "acme-demo/platform-infra",
+        "acme-demo/api-gateway"
+      ],
+      "jira_projects": [
+        "PLAT"
+      ],
+      "members": {
+        "rgarcia": "Rosa Garcia",
+        "tnguyen": "Tuan Nguyen",
+        "bsmith": "Ben Smith",
+        "ylin": "Yuki Lin"
+      }
+    },
+    {
+      "key": "mobile",
+      "name": "Mobile",
+      "github_repos": [
+        "acme-demo/mobile-app"
+      ],
+      "jira_projects": [
+        "MOB"
+      ],
+      "members": {
+        "dpatel": "Dev Patel",
+        "lmartin": "Lucie Martin",
+        "sokoro": "Sam Okoro",
+        "hkim": "Hana Kim"
+      }
+    },
+    {
+      "key": "growth",
+      "name": "Growth",
+      "github_repos": [
+        "acme-demo/growth-web"
+      ],
+      "jira_projects": [
+        "GRW"
+      ],
+      "members": {
+        "egarcia": "Elena Garcia",
+        "kwong": "Kevin Wong",
+        "nadeyemi": "Nia Adeyemi",
+        "oberg": "Olaf Berg"
+      }
+    }
+  ]
+}

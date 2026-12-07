@@ -1,0 +1,405 @@
+{
+ "issues": [
+  {
+   "key": "MOB-135",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-135",
+   "fields": {
+    "summary": "Offline Mode",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-18T18:19:00.000+0000",
+    "resolutiondate": "2026-11-13T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-dpatel",
+     "displayName": "Dev Patel"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Offline Mode."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-11-13"
+   }
+  },
+  {
+   "key": "MOB-136",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-136",
+   "fields": {
+    "summary": "Sync conflict resolution for cart",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-10T17:43:00.000+0000",
+    "resolutiondate": "2026-10-26T11:17:00.000+0000",
+    "assignee": {
+     "accountId": "acc-hkim",
+     "displayName": "Hana Kim"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Sync conflict resolution for cart. Part of Offline Mode."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "MOB-135",
+     "fields": {
+      "summary": "Offline Mode",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "MOB-137",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-137",
+   "fields": {
+    "summary": "Images missing in offline order details",
+    "issuetype": {
+     "name": "Bug"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-24T09:44:00.000+0000",
+    "resolutiondate": "2026-11-09T13:44:00.000+0000",
+    "assignee": {
+     "accountId": "acc-dpatel",
+     "displayName": "Dev Patel"
+    },
+    "labels": [
+     "bug"
+    ],
+    "fixVersions": [
+     {
+      "name": "Offline Mode"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Images missing in offline order details. Part of Offline Mode."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "parent": {
+     "key": "MOB-135",
+     "fields": {
+      "summary": "Offline Mode",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "MOB-138",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-138",
+   "fields": {
+    "summary": "Ios 19 support",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-09T13:59:00.000+0000",
+    "resolutiondate": "2026-11-13T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-lmartin",
+     "displayName": "Lucie Martin"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for iOS 19 Support."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-11-13"
+   }
+  },
+  {
+   "key": "MOB-139",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-139",
+   "fields": {
+    "summary": "Adopt new notification permission prompt",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-22T10:40:00.000+0000",
+    "resolutiondate": "2026-11-05T12:31:00.000+0000",
+    "assignee": {
+     "accountId": "acc-sokoro",
+     "displayName": "Sam Okoro"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Adopt new notification permission prompt. Part of iOS 19 Support."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "MOB-138",
+     "fields": {
+      "summary": "iOS 19 Support",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "MOB-140",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-140",
+   "fields": {
+    "summary": "Push Notifications v2",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-10-30T12:17:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-sokoro",
+     "displayName": "Sam Okoro"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Push Notifications v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-12-18"
+   }
+  },
+  {
+   "key": "MOB-141",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-141",
+   "fields": {
+    "summary": "Rich push notifications with images",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-03T12:46:00.000+0000",
+    "resolutiondate": "2026-11-11T13:46:00.000+0000",
+    "assignee": {
+     "accountId": "acc-sokoro",
+     "displayName": "Sam Okoro"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Push Notifications v2"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Rich push notifications with images. Part of Push Notifications v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "MOB-140",
+     "fields": {
+      "summary": "Push Notifications v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "MOB-142",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/MOB-142",
+   "fields": {
+    "summary": "Migrate push sending to FCM HTTP v1",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-23T16:27:00.000+0000",
+    "resolutiondate": "2026-11-30T13:41:00.000+0000",
+    "assignee": {
+     "accountId": "acc-sokoro",
+     "displayName": "Sam Okoro"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Migrate push sending to FCM HTTP v1. Part of Push Notifications v2."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "MOB-140",
+     "fields": {
+      "summary": "Push Notifications v2",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "isLast": true
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "number": 1,
+  "title": "Offline Mode",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/milestone/1",
+  "created_at": "2026-09-21T12:26:00Z",
+  "due_on": "2026-11-13T07:00:00Z",
+  "description": "Tracking milestone for Offline Mode"
+ },
+ {
+  "number": 2,
+  "title": "iOS 19 Support",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/mobile-app/milestone/2",
+  "created_at": "2026-10-12T09:22:00Z",
+  "due_on": "2026-11-13T07:00:00Z",
+  "description": "Tracking milestone for iOS 19 Support"
+ },
+ {
+  "number": 3,
+  "title": "Push Notifications v2",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/mobile-app/milestone/3",
+  "created_at": "2026-11-02T12:32:00Z",
+  "due_on": "2026-12-18T07:00:00Z",
+  "description": "Tracking milestone for Push Notifications v2"
+ }
+]

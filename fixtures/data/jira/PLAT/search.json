@@ -1,0 +1,818 @@
+{
+ "issues": [
+  {
+   "key": "PLAT-121",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-121",
+   "fields": {
+    "summary": "Kubernetes 1.31 Upgrade",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-18T12:45:00.000+0000",
+    "resolutiondate": "2026-10-30T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-rgarcia",
+     "displayName": "Rosa Garcia"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Kubernetes 1.31 Upgrade."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-10-30"
+   }
+  },
+  {
+   "key": "PLAT-122",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-122",
+   "fields": {
+    "summary": "Upgrade staging cluster to 1.31",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-18T10:25:00.000+0000",
+    "resolutiondate": "2026-09-29T15:16:00.000+0000",
+    "assignee": {
+     "accountId": "acc-ylin",
+     "displayName": "Yuki Lin"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Kubernetes 1.31 Upgrade"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Upgrade staging cluster to 1.31. Part of Kubernetes 1.31 Upgrade."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PLAT-121",
+     "fields": {
+      "summary": "Kubernetes 1.31 Upgrade",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-123",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-123",
+   "fields": {
+    "summary": "Replace deprecated PodSecurityPolicy manifests",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-09-24T09:51:00.000+0000",
+    "resolutiondate": "2026-10-06T16:50:00.000+0000",
+    "assignee": {
+     "accountId": "acc-ylin",
+     "displayName": "Yuki Lin"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Kubernetes 1.31 Upgrade"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Replace deprecated PodSecurityPolicy manifests. Part of Kubernetes 1.31 Upgrade."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PLAT-121",
+     "fields": {
+      "summary": "Kubernetes 1.31 Upgrade",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-124",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-124",
+   "fields": {
+    "summary": "Upgrade production cluster to 1.31",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-13T11:21:00.000+0000",
+    "resolutiondate": "2026-10-20T14:15:00.000+0000",
+    "assignee": {
+     "accountId": "acc-rgarcia",
+     "displayName": "Rosa Garcia"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Kubernetes 1.31 Upgrade"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Upgrade production cluster to 1.31. Part of Kubernetes 1.31 Upgrade."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PLAT-121",
+     "fields": {
+      "summary": "Kubernetes 1.31 Upgrade",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-125",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-125",
+   "fields": {
+    "summary": "Update Helm charts for new API versions",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-13T09:04:00.000+0000",
+    "resolutiondate": "2026-10-26T18:37:00.000+0000",
+    "assignee": {
+     "accountId": "acc-ylin",
+     "displayName": "Yuki Lin"
+    },
+    "labels": [],
+    "fixVersions": [
+     {
+      "name": "Kubernetes 1.31 Upgrade"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Update Helm charts for new API versions. Part of Kubernetes 1.31 Upgrade."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    }
+   }
+  },
+  {
+   "key": "PLAT-126",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-126",
+   "fields": {
+    "summary": "Observability revamp",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-02T09:00:00.000+0000",
+    "resolutiondate": "2026-11-27T17:00:00.000+0000",
+    "assignee": {
+     "accountId": "acc-tnguyen",
+     "displayName": "Tuan Nguyen"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Observability Revamp."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-11-27"
+   }
+  },
+  {
+   "key": "PLAT-127",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-127",
+   "fields": {
+    "summary": "OpenTelemetry tracing for core services",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-13T13:08:00.000+0000",
+    "resolutiondate": "2026-10-19T14:36:00.000+0000",
+    "assignee": {
+     "accountId": "acc-bsmith",
+     "displayName": "Ben Smith"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "OpenTelemetry tracing for core services. Part of Observability Revamp."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PLAT-126",
+     "fields": {
+      "summary": "Observability Revamp",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-128",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-128",
+   "fields": {
+    "summary": "Service-level objective dashboards",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-11T13:03:00.000+0000",
+    "resolutiondate": "2026-10-23T14:01:00.000+0000",
+    "assignee": {
+     "accountId": "acc-rgarcia",
+     "displayName": "Rosa Garcia"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Service-level objective dashboards. Part of Observability Revamp."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PLAT-126",
+     "fields": {
+      "summary": "Observability Revamp",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-129",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-129",
+   "fields": {
+    "summary": "Log shipping drops lines under load",
+    "issuetype": {
+     "name": "Bug"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-02T10:59:00.000+0000",
+    "resolutiondate": "2026-11-09T16:46:00.000+0000",
+    "assignee": {
+     "accountId": "acc-tnguyen",
+     "displayName": "Tuan Nguyen"
+    },
+    "labels": [
+     "bug"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Log shipping drops lines under load. Part of Observability Revamp."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "parent": {
+     "key": "PLAT-126",
+     "fields": {
+      "summary": "Observability Revamp",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-130",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-130",
+   "fields": {
+    "summary": "Alert routing by service ownership",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-04T10:03:00.000+0000",
+    "resolutiondate": "2026-11-16T15:52:00.000+0000",
+    "assignee": {
+     "accountId": "acc-ylin",
+     "displayName": "Yuki Lin"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Alert routing by service ownership. Part of Observability Revamp."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PLAT-126",
+     "fields": {
+      "summary": "Observability Revamp",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-131",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-131",
+   "fields": {
+    "summary": "Tracing sampling policy",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-15T14:39:00.000+0000",
+    "resolutiondate": "2026-11-25T16:23:00.000+0000",
+    "assignee": {
+     "accountId": "acc-rgarcia",
+     "displayName": "Rosa Garcia"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tracing sampling policy. Part of Observability Revamp."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "parent": {
+     "key": "PLAT-126",
+     "fields": {
+      "summary": "Observability Revamp",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-132",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-132",
+   "fields": {
+    "summary": "Gateway Rate Limiting",
+    "issuetype": {
+     "name": "Epic"
+    },
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-10-30T15:50:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-bsmith",
+     "displayName": "Ben Smith"
+    },
+    "labels": [
+     "roadmap"
+    ],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Epic for Gateway Rate Limiting."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "duedate": "2026-12-18"
+   }
+  },
+  {
+   "key": "PLAT-133",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-133",
+   "fields": {
+    "summary": "Per-tenant rate limits in API gateway",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-10-29T11:59:00.000+0000",
+    "resolutiondate": "2026-11-11T17:52:00.000+0000",
+    "assignee": {
+     "accountId": "acc-ylin",
+     "displayName": "Yuki Lin"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Per-tenant rate limits in API gateway. Part of Gateway Rate Limiting."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PLAT-132",
+     "fields": {
+      "summary": "Gateway Rate Limiting",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-134",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-134",
+   "fields": {
+    "summary": "Redis cluster for rate limit counters",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "created": "2026-11-18T18:52:00.000+0000",
+    "resolutiondate": "2026-11-27T12:03:00.000+0000",
+    "assignee": {
+     "accountId": "acc-tnguyen",
+     "displayName": "Tuan Nguyen"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Redis cluster for rate limit counters. Part of Gateway Rate Limiting."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PLAT-132",
+     "fields": {
+      "summary": "Gateway Rate Limiting",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-135",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-135",
+   "fields": {
+    "summary": "Burst traffic bypasses limiter during deploys",
+    "issuetype": {
+     "name": "Bug"
+    },
+    "status": {
+     "name": "In Review",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-11-23T10:41:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-tnguyen",
+     "displayName": "Tuan Nguyen"
+    },
+    "labels": [
+     "bug"
+    ],
+    "fixVersions": [
+     {
+      "name": "Gateway Rate Limiting"
+     }
+    ],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Burst traffic bypasses limiter during deploys. Part of Gateway Rate Limiting."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "High"
+    },
+    "parent": {
+     "key": "PLAT-132",
+     "fields": {
+      "summary": "Gateway Rate Limiting",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  },
+  {
+   "key": "PLAT-136",
+   "self": "https://acme-demo.atlassian.net/rest/api/3/issue/PLAT-136",
+   "fields": {
+    "summary": "Load test the rate limiter",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "In Review",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "created": "2026-12-03T12:00:00.000+0000",
+    "resolutiondate": null,
+    "assignee": {
+     "accountId": "acc-ylin",
+     "displayName": "Yuki Lin"
+    },
+    "labels": [],
+    "fixVersions": [],
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Load test the rate limiter. Part of Gateway Rate Limiting."
+        }
+       ]
+      }
+     ]
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "parent": {
+     "key": "PLAT-132",
+     "fields": {
+      "summary": "Gateway Rate Limiting",
+      "issuetype": {
+       "name": "Epic"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "isLast": true
+}

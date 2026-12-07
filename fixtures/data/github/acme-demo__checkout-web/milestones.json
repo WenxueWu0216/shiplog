@@ -1,0 +1,29 @@
+[
+ {
+  "number": 1,
+  "title": "Checkout v2",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/milestone/1",
+  "created_at": "2026-09-21T09:04:00Z",
+  "due_on": "2026-11-06T07:00:00Z",
+  "description": "Tracking milestone for Checkout v2"
+ },
+ {
+  "number": 2,
+  "title": "Refunds Automation",
+  "state": "closed",
+  "html_url": "https://github.com/acme-demo/checkout-web/milestone/2",
+  "created_at": "2026-10-12T12:06:00Z",
+  "due_on": "2026-11-20T07:00:00Z",
+  "description": "Tracking milestone for Refunds Automation"
+ },
+ {
+  "number": 3,
+  "title": "PCI Audit 2026",
+  "state": "open",
+  "html_url": "https://github.com/acme-demo/checkout-web/milestone/3",
+  "created_at": "2026-11-02T10:05:00Z",
+  "due_on": "2026-12-18T07:00:00Z",
+  "description": "Tracking milestone for PCI Audit 2026"
+ }
+]

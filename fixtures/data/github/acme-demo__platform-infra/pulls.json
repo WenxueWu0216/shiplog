@@ -86,7 +86,7 @@
  },
  {
   "number": 11,
-  "title": "Add tests for provision Redis cluster for rate limit state",
+  "title": "Add tests for Redis cluster for rate limit state",
   "body": "Follow-up.\n\nRefs PLAT-134",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/platform-infra/pull/11",
@@ -94,7 +94,7 @@
    "login": "tnguyen"
   },
   "head": {
-   "ref": "tnguyen/add-tests-for-provision-redis-cluster-fo"
+   "ref": "tnguyen/add-tests-for-redis-cluster-for-rate-lim"
   },
   "milestone": null,
   "created_at": "2026-11-25T07:03:00Z",
@@ -120,7 +120,7 @@
  },
  {
   "number": 9,
-  "title": "Add tests for return RateLimit-* headers from gateway",
+  "title": "Add tests for RateLimit-* headers from gateway",
   "body": "Follow-up.\n\nRefs #7",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/platform-infra/pull/9",
@@ -128,7 +128,7 @@
    "login": "tnguyen"
   },
   "head": {
-   "ref": "tnguyen/add-tests-for-return-ratelimit-headers-f"
+   "ref": "tnguyen/add-tests-for-ratelimit-headers-from-gat"
   },
   "milestone": null,
   "created_at": "2026-11-19T09:26:00Z",
@@ -154,7 +154,7 @@
  },
  {
   "number": 6,
-  "title": "Add tests for add per-tenant token bucket rate limiter",
+  "title": "Add tests for per-tenant token bucket rate limiter",
   "body": "Follow-up.\n\nRefs PLAT-133",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/platform-infra/pull/6",
@@ -162,7 +162,7 @@
    "login": "ylin"
   },
   "head": {
-   "ref": "ylin/add-tests-for-add-per-tenant-token-bucke"
+   "ref": "ylin/add-tests-for-per-tenant-token-bucket-ra"
   },
   "milestone": null,
   "created_at": "2026-11-11T16:52:00Z",

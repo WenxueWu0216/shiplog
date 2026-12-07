@@ -378,7 +378,7 @@ class Generator:
                     if closed and rng.random() < 0.15:
                         follow_day = done_at + timedelta(days=rng.randint(1, 3))
                         if follow_day <= NOW:
-                            follow_title = f"Add tests for {pr_title[0].lower()}{pr_title[1:]}"
+                            follow_title = f"Add tests for {pr_title.split(' ', 1)[1]}"
                             self.add_pr(team, repo, owner, follow_title, f"Follow-up.\n\nRefs {ref_text}",
                                         f"{owner}/{slug(follow_title)}", follow_day, True, pr_milestone)
 

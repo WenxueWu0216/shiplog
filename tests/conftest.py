@@ -40,3 +40,24 @@ def linked(bundle):
 def team() -> TeamConfig:
     return TeamConfig(key="payments", name="Payments", github_repos=["acme/payments-api"], jira_projects=["PAY"],
                       members={"mchen": "Mei Chen"})
+
+
+@pytest.fixture(scope="session")
+def engine(settings):
+    from shiplog import db
+
+    eng = db.get_engine(settings.database_url)
+    db.reset_db(eng)
+    return eng
+
+
+@pytest.fixture(scope="session")
+def loaded_session(engine, settings):
+    """A database populated from fixtures (shared, treat as read-mostly)."""
+    from shiplog import db
+    from shiplog.pipeline import sync
+
+    session = db.session_factory(engine)()
+    sync(session, settings)
+    yield session
+    session.close()

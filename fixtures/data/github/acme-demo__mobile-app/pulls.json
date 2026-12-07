@@ -140,7 +140,7 @@
  },
  {
   "number": 24,
-  "title": "Add tests for add notification preferences screen",
+  "title": "Add tests for notification preferences screen",
   "body": "Follow-up.\n\nRefs #22",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/mobile-app/pull/24",
@@ -148,7 +148,7 @@
    "login": "dpatel"
   },
   "head": {
-   "ref": "dpatel/add-tests-for-add-notification-preferenc"
+   "ref": "dpatel/add-tests-for-notification-preferences-s"
   },
   "milestone": null,
   "created_at": "2026-11-16T07:17:00Z",
@@ -259,7 +259,7 @@
  },
  {
   "number": 13,
-  "title": "Add tests for prefetch order thumbnails for offline use",
+  "title": "Add tests for order thumbnails for offline use",
   "body": "Follow-up.\n\nRefs MOB-137",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/mobile-app/pull/13",
@@ -267,7 +267,7 @@
    "login": "dpatel"
   },
   "head": {
-   "ref": "dpatel/add-tests-for-prefetch-order-thumbnails-"
+   "ref": "dpatel/add-tests-for-order-thumbnails-for-offli"
   },
   "milestone": null,
   "created_at": "2026-11-11T07:44:00Z",
@@ -293,7 +293,7 @@
  },
  {
   "number": 11,
-  "title": "Add tests for track offline mode analytics events",
+  "title": "Add tests for offline mode analytics events",
   "body": "Follow-up.\n\nRefs #9",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/mobile-app/pull/11",
@@ -301,7 +301,7 @@
    "login": "hkim"
   },
   "head": {
-   "ref": "hkim/add-tests-for-track-offline-mode-analyti"
+   "ref": "hkim/add-tests-for-offline-mode-analytics-eve"
   },
   "milestone": null,
   "created_at": "2026-11-02T13:58:00Z",
@@ -361,7 +361,7 @@
  },
  {
   "number": 5,
-  "title": "Add tests for queue cart mutations while offline",
+  "title": "Add tests for cart mutations while offline",
   "body": "Follow-up.\n\nRefs #3",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/mobile-app/pull/5",
@@ -369,7 +369,7 @@
    "login": "lmartin"
   },
   "head": {
-   "ref": "lmartin/add-tests-for-queue-cart-mutations-while"
+   "ref": "lmartin/add-tests-for-cart-mutations-while-offli"
   },
   "milestone": {
    "number": 1,

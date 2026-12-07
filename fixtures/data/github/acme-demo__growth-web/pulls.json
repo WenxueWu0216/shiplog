@@ -171,7 +171,7 @@
  },
  {
   "number": 22,
-  "title": "Add tests for integrate experiment assignment SDK",
+  "title": "Add tests for experiment assignment SDK",
   "body": "Follow-up.\n\nRefs GRW-129",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/growth-web/pull/22",
@@ -179,7 +179,7 @@
    "login": "nadeyemi"
   },
   "head": {
-   "ref": "nadeyemi/add-tests-for-integrate-experiment-assig"
+   "ref": "nadeyemi/add-tests-for-experiment-assignment-sdk"
   },
   "milestone": null,
   "created_at": "2026-11-21T16:53:00Z",
@@ -205,7 +205,7 @@
  },
  {
   "number": 20,
-  "title": "Add tests for build plan comparison table",
+  "title": "Add tests for plan comparison table",
   "body": "Follow-up.\n\nRefs acme-demo/growth-web#18",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/growth-web/pull/20",
@@ -213,7 +213,7 @@
    "login": "oberg"
   },
   "head": {
-   "ref": "oberg/add-tests-for-build-plan-comparison-tabl"
+   "ref": "oberg/add-tests-for-plan-comparison-table"
   },
   "milestone": null,
   "created_at": "2026-11-13T08:53:00Z",
@@ -290,7 +290,7 @@
  },
  {
   "number": 13,
-  "title": "Add tests for prevent double referral credit on upgrade",
+  "title": "Add tests for double referral credit on upgrade",
   "body": "Follow-up.\n\nRefs acme-demo/growth-web#11",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/growth-web/pull/13",
@@ -298,7 +298,7 @@
    "login": "oberg"
   },
   "head": {
-   "ref": "oberg/add-tests-for-prevent-double-referral-cr"
+   "ref": "oberg/add-tests-for-double-referral-credit-on-"
   },
   "milestone": null,
   "created_at": "2026-11-01T12:22:00Z",
@@ -392,7 +392,7 @@
  },
  {
   "number": 6,
-  "title": "Add tests for accept plus-addressed emails in signup",
+  "title": "Add tests for plus-addressed emails in signup",
   "body": "Follow-up.\n\nRefs #4",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/growth-web/pull/6",
@@ -400,7 +400,7 @@
    "login": "nadeyemi"
   },
   "head": {
-   "ref": "nadeyemi/add-tests-for-accept-plus-addressed-emai"
+   "ref": "nadeyemi/add-tests-for-plus-addressed-emails-in-s"
   },
   "milestone": null,
   "created_at": "2026-10-13T10:50:00Z",

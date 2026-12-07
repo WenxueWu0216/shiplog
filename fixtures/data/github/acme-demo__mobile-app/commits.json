@@ -129,7 +129,7 @@
   "sha": "9571623cb33858a1a445f305c628087de0aadaba",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/9571623cb33858a1a445f305c628087de0aadaba",
   "commit": {
-   "message": "Address review feedback on add tests for add notification preferences screen",
+   "message": "Address review feedback on add tests for notification preferences screen",
    "author": {
     "name": "dpatel",
     "date": "2026-11-16T19:17:00Z"
@@ -143,7 +143,7 @@
   "sha": "e14cbde5a7094548b8e3621baafb37173a8335f8",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/e14cbde5a7094548b8e3621baafb37173a8335f8",
   "commit": {
-   "message": "Address review feedback on add tests for add notification preferences screen",
+   "message": "Address review feedback on add tests for notification preferences screen",
    "author": {
     "name": "dpatel",
     "date": "2026-11-16T14:17:00Z"
@@ -171,7 +171,7 @@
   "sha": "d89308826bd0cd12a5aef8a6bfc5056e96619afb",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/d89308826bd0cd12a5aef8a6bfc5056e96619afb",
   "commit": {
-   "message": "Add tests for add notification preferences screen",
+   "message": "Add tests for notification preferences screen",
    "author": {
     "name": "dpatel",
     "date": "2026-11-16T09:17:00Z"
@@ -185,7 +185,7 @@
   "sha": "42db5b4b6c7be37e5625e67151b315ec4b61b0fd",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/42db5b4b6c7be37e5625e67151b315ec4b61b0fd",
   "commit": {
-   "message": "Address review feedback on add tests for prefetch order thumbnails for offline use",
+   "message": "Address review feedback on add tests for order thumbnails for offline use",
    "author": {
     "name": "dpatel",
     "date": "2026-11-11T19:44:00Z"
@@ -199,7 +199,7 @@
   "sha": "347a7325a5753d8bc1e299a3cabe5e52190d78d3",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/347a7325a5753d8bc1e299a3cabe5e52190d78d3",
   "commit": {
-   "message": "Address review feedback on add tests for prefetch order thumbnails for offline use",
+   "message": "Address review feedback on add tests for order thumbnails for offline use",
    "author": {
     "name": "dpatel",
     "date": "2026-11-11T14:44:00Z"
@@ -213,7 +213,7 @@
   "sha": "21f5986819918b8a7a243b324990c224a1dbbd89",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/21f5986819918b8a7a243b324990c224a1dbbd89",
   "commit": {
-   "message": "Add tests for prefetch order thumbnails for offline use",
+   "message": "Add tests for order thumbnails for offline use",
    "author": {
     "name": "dpatel",
     "date": "2026-11-11T09:44:00Z"
@@ -409,7 +409,7 @@
   "sha": "075b058bb363af43244fbafcfa376a6e5848fc64",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/075b058bb363af43244fbafcfa376a6e5848fc64",
   "commit": {
-   "message": "Add tests for track offline mode analytics events",
+   "message": "Add tests for offline mode analytics events",
    "author": {
     "name": "hkim",
     "date": "2026-11-02T15:58:00Z"
@@ -591,7 +591,7 @@
   "sha": "9cf99a99d039b9636a4d76e6a43dede7a5c8e5c5",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/9cf99a99d039b9636a4d76e6a43dede7a5c8e5c5",
   "commit": {
-   "message": "Address review feedback on add tests for queue cart mutations while offline",
+   "message": "Address review feedback on add tests for cart mutations while offline",
    "author": {
     "name": "lmartin",
     "date": "2026-10-14T00:38:00Z"
@@ -605,7 +605,7 @@
   "sha": "81c75baba48792c59bab534084ac8fe63313a101",
   "html_url": "https://github.com/acme-demo/mobile-app/commit/81c75baba48792c59bab534084ac8fe63313a101",
   "commit": {
-   "message": "Add tests for queue cart mutations while offline",
+   "message": "Add tests for cart mutations while offline",
    "author": {
     "name": "lmartin",
     "date": "2026-10-13T19:38:00Z"

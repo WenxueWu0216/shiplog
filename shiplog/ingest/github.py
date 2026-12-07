@@ -9,7 +9,7 @@ from typing import Any, Protocol
 import httpx
 
 from shiplog.schemas import Commit, IngestBundle, MilestoneSource, PullRequest, TeamConfig, WorkItem
-from shiplog.timeutil import parse_date, parse_dt
+from shiplog.timeutil import parse_date, parse_dt, utcnow
 
 API_URL = "https://api.github.com"
 _NEXT_LINK = re.compile(r'<([^>]+)>;\s*rel="next"')
@@ -190,4 +190,4 @@ class GitHubSource:
 
 
 def default_since(lookback_days: int, now: datetime | None = None) -> datetime:
-    return (now or datetime.utcnow()) - timedelta(days=lookback_days)
+    return (now or utcnow()) - timedelta(days=lookback_days)

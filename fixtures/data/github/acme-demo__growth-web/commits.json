@@ -45,7 +45,7 @@
   "sha": "7db2a17e42bb68de2af4cce5cddc68d655a25f59",
   "html_url": "https://github.com/acme-demo/growth-web/commit/7db2a17e42bb68de2af4cce5cddc68d655a25f59",
   "commit": {
-   "message": "Add tests for integrate experiment assignment SDK (#22)",
+   "message": "Add tests for experiment assignment SDK (#22)",
    "author": {
     "name": "nadeyemi",
     "date": "2026-11-25T17:53:00Z"
@@ -87,7 +87,7 @@
   "sha": "18d42af1f53c77bf727ea8e2c73fa90823c77e7a",
   "html_url": "https://github.com/acme-demo/growth-web/commit/18d42af1f53c77bf727ea8e2c73fa90823c77e7a",
   "commit": {
-   "message": "Add tests for build plan comparison table (#20)",
+   "message": "Add tests for plan comparison table (#20)",
    "author": {
     "name": "oberg",
     "date": "2026-11-14T11:53:00Z"
@@ -171,7 +171,7 @@
   "sha": "84685b61c79664706709ab4c5be04057907e897c",
   "html_url": "https://github.com/acme-demo/growth-web/commit/84685b61c79664706709ab4c5be04057907e897c",
   "commit": {
-   "message": "Add tests for prevent double referral credit on upgrade (#13)",
+   "message": "Add tests for double referral credit on upgrade (#13)",
    "author": {
     "name": "oberg",
     "date": "2026-11-04T18:22:00Z"
@@ -283,7 +283,7 @@
   "sha": "ab5b95f4af0af748026348f701397a296d4fdbf8",
   "html_url": "https://github.com/acme-demo/growth-web/commit/ab5b95f4af0af748026348f701397a296d4fdbf8",
   "commit": {
-   "message": "Add tests for accept plus-addressed emails in signup (#6)",
+   "message": "Add tests for plus-addressed emails in signup (#6)",
    "author": {
     "name": "nadeyemi",
     "date": "2026-10-15T13:50:00Z"

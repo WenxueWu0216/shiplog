@@ -73,7 +73,7 @@
  },
  {
   "number": 2,
-  "title": "Add tests for build single-page checkout layout",
+  "title": "Add tests for single-page checkout layout",
   "body": "Follow-up.\n\nRefs PAY-122",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/checkout-web/pull/2",
@@ -81,7 +81,7 @@
    "login": "mchen"
   },
   "head": {
-   "ref": "mchen/add-tests-for-build-single-page-checkout"
+   "ref": "mchen/add-tests-for-single-page-checkout-layou"
   },
   "milestone": null,
   "created_at": "2026-09-28T07:58:00Z",

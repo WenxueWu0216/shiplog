@@ -129,7 +129,7 @@
   "sha": "cc4169a3ae3a2b7fdfe01893f3aed0b6c7ac1491",
   "html_url": "https://github.com/acme-demo/checkout-web/commit/cc4169a3ae3a2b7fdfe01893f3aed0b6c7ac1491",
   "commit": {
-   "message": "Add tests for add Apple Pay button to checkout (#4)",
+   "message": "Add tests for Apple Pay button to checkout (#4)",
    "author": {
     "name": "aokafor",
     "date": "2026-10-18T17:55:00Z"
@@ -157,7 +157,7 @@
   "sha": "c6f877186d76b07e881ed162ae2eb1547f150524",
   "html_url": "https://github.com/acme-demo/checkout-web/commit/c6f877186d76b07e881ed162ae2eb1547f150524",
   "commit": {
-   "message": "Add tests for build single-page checkout layout (#2)",
+   "message": "Add tests for single-page checkout layout (#2)",
    "author": {
     "name": "mchen",
     "date": "2026-10-01T11:58:00Z"

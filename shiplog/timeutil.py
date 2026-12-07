@@ -32,3 +32,8 @@ def in_week(value: datetime | None, start: date) -> bool:
     if value is None:
         return False
     return start <= value.date() < start + timedelta(days=7)
+
+
+def utcnow() -> datetime:
+    """Current time as naive UTC, matching how timestamps are stored."""
+    return datetime.now(timezone.utc).replace(tzinfo=None)

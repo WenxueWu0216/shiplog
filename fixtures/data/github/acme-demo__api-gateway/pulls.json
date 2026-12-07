@@ -86,7 +86,7 @@
  },
  {
   "number": 9,
-  "title": "Add tests for drop high-cardinality http_path label",
+  "title": "Add tests for high-cardinality http_path label",
   "body": "Follow-up.\n\nRefs #7",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/api-gateway/pull/9",
@@ -94,7 +94,7 @@
    "login": "tnguyen"
   },
   "head": {
-   "ref": "tnguyen/add-tests-for-drop-high-cardinality-http"
+   "ref": "tnguyen/add-tests-for-high-cardinality-http-path"
   },
   "milestone": {
    "number": 2,
@@ -160,7 +160,7 @@
  },
  {
   "number": 4,
-  "title": "Add tests for roll production node pools to Kubernetes 1.31",
+  "title": "Add tests for production node pools to Kubernetes 1.31",
   "body": "Follow-up.\n\nRefs PLAT-124",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/api-gateway/pull/4",
@@ -168,7 +168,7 @@
    "login": "rgarcia"
   },
   "head": {
-   "ref": "rgarcia/add-tests-for-roll-production-node-pools"
+   "ref": "rgarcia/add-tests-for-production-node-pools-to-k"
   },
   "milestone": null,
   "created_at": "2026-10-21T14:15:00Z",

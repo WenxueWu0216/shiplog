@@ -17,7 +17,7 @@
   "sha": "65322a48cbbc6c9419f48c75687dd5121032888d",
   "html_url": "https://github.com/acme-demo/platform-infra/commit/65322a48cbbc6c9419f48c75687dd5121032888d",
   "commit": {
-   "message": "Merge pull request #11 from acme-demo/tnguyen/add-tests-for-provision-redis-cluster-fo\n\nAdd tests for provision Redis cluster for rate limit state",
+   "message": "Merge pull request #11 from acme-demo/tnguyen/add-tests-for-redis-cluster-for-rate-lim\n\nAdd tests for Redis cluster for rate limit state",
    "author": {
     "name": "tnguyen",
     "date": "2026-11-29T12:03:00Z"
@@ -45,7 +45,7 @@
   "sha": "e07b59d80a5527a25fb65b55ea14843a72c39a28",
   "html_url": "https://github.com/acme-demo/platform-infra/commit/e07b59d80a5527a25fb65b55ea14843a72c39a28",
   "commit": {
-   "message": "Merge pull request #9 from acme-demo/tnguyen/add-tests-for-return-ratelimit-headers-f\n\nAdd tests for return RateLimit-* headers from gateway",
+   "message": "Merge pull request #9 from acme-demo/tnguyen/add-tests-for-ratelimit-headers-from-gat\n\nAdd tests for RateLimit-* headers from gateway",
    "author": {
     "name": "tnguyen",
     "date": "2026-11-21T13:26:00Z"
@@ -87,7 +87,7 @@
   "sha": "726c2c95f8dca309b5b39023fd09e37c7f9c1321",
   "html_url": "https://github.com/acme-demo/platform-infra/commit/726c2c95f8dca309b5b39023fd09e37c7f9c1321",
   "commit": {
-   "message": "Merge pull request #6 from acme-demo/ylin/add-tests-for-add-per-tenant-token-bucke\n\nAdd tests for add per-tenant token bucket rate limiter",
+   "message": "Merge pull request #6 from acme-demo/ylin/add-tests-for-per-tenant-token-bucket-ra\n\nAdd tests for per-tenant token bucket rate limiter",
    "author": {
     "name": "ylin",
     "date": "2026-11-14T17:52:00Z"

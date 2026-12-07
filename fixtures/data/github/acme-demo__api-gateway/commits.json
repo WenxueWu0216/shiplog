@@ -87,7 +87,7 @@
   "sha": "731bbc4164b0bb142f217e720f650638b5b94af3",
   "html_url": "https://github.com/acme-demo/api-gateway/commit/731bbc4164b0bb142f217e720f650638b5b94af3",
   "commit": {
-   "message": "Merge pull request #9 from acme-demo/tnguyen/add-tests-for-drop-high-cardinality-http\n\nAdd tests for drop high-cardinality http_path label",
+   "message": "Merge pull request #9 from acme-demo/tnguyen/add-tests-for-high-cardinality-http-path\n\nAdd tests for high-cardinality http_path label",
    "author": {
     "name": "tnguyen",
     "date": "2026-11-04T14:00:00Z"
@@ -157,7 +157,7 @@
   "sha": "209342ca05955fb9f7d17ebddf75c883d07884b7",
   "html_url": "https://github.com/acme-demo/api-gateway/commit/209342ca05955fb9f7d17ebddf75c883d07884b7",
   "commit": {
-   "message": "Merge pull request #4 from acme-demo/rgarcia/add-tests-for-roll-production-node-pools\n\nAdd tests for roll production node pools to Kubernetes 1.31",
+   "message": "Merge pull request #4 from acme-demo/rgarcia/add-tests-for-production-node-pools-to-k\n\nAdd tests for production node pools to Kubernetes 1.31",
    "author": {
     "name": "rgarcia",
     "date": "2026-10-23T14:15:00Z"

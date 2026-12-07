@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local state
+.env
+.env.*
+!.env.example
+*.db
+.cache/
+eval/runs/
+
+# Node
+node_modules/
+web/dist/
+web/coverage/
+
+# Editors / tools
+.idea/
+.vscode/
+.DS_Store
+.claude/

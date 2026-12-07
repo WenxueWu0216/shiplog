@@ -155,7 +155,7 @@
  {
   "number": 4,
   "title": "Add tests for add Apple Pay button to checkout",
-  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "body": "Follow-up.\n\nRefs PAY-124",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/checkout-web/pull/4",
   "user": {
@@ -189,7 +189,7 @@
  {
   "number": 2,
   "title": "Add tests for build single-page checkout layout",
-  "body": "Follow-up.\n\nPart of Checkout v2.",
+  "body": "Follow-up.\n\nRefs PAY-122",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/checkout-web/pull/2",
   "user": {

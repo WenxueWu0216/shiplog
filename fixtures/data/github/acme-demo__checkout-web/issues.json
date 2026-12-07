@@ -74,7 +74,7 @@
  {
   "number": 2,
   "title": "Add tests for build single-page checkout layout",
-  "body": "Follow-up.\n\nPart of Checkout v2.",
+  "body": "Follow-up.\n\nRefs PAY-122",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/checkout-web/pull/2",
   "user": {

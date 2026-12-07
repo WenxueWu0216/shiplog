@@ -104,7 +104,7 @@
  {
   "number": 9,
   "title": "Add tests for publish refund.status webhook events",
-  "body": "Follow-up.\n\nPart of Refunds Automation.",
+  "body": "Follow-up.\n\nRefs PAY-130",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/payments-api/pull/9",
   "user": {
@@ -138,7 +138,7 @@
  {
   "number": 7,
   "title": "Add tests for add idempotency keys to refund retries",
-  "body": "Follow-up.\n\nPart of Refunds Automation.",
+  "body": "Follow-up.\n\nRefs PAY-129",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/payments-api/pull/7",
   "user": {

@@ -87,7 +87,7 @@
  {
   "number": 11,
   "title": "Add tests for provision Redis cluster for rate limit state",
-  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "body": "Follow-up.\n\nRefs PLAT-134",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/platform-infra/pull/11",
   "user": {
@@ -155,7 +155,7 @@
  {
   "number": 6,
   "title": "Add tests for add per-tenant token bucket rate limiter",
-  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "body": "Follow-up.\n\nRefs PLAT-133",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/platform-infra/pull/6",
   "user": {

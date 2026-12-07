@@ -347,6 +347,7 @@ class Generator:
                     branch = f"feature/{key}-{slug(pr_title)}" if ref_style == "branch" else f"{owner}/{slug(pr_title)}"
                     body = f"Implements {key}.\n\nPart of {title}." if ref_style == "body" else f"{pr_title}.\n\nTesting: unit + staging."
                     pr_milestone = None
+                    ref_text = key
                 else:
                     number = repo.number()
                     milestone_obj = {"number": m_index + 1, "title": gh_title} if rng.random() < 0.9 else None
@@ -370,6 +371,7 @@ class Generator:
                     body = f"{pr_title}.\n\n{keyword} {ref}"
                     # Without a milestone on the issue, put it on the PR so linking can still find it.
                     pr_milestone = None if milestone_obj else {"number": m_index + 1, "title": gh_title}
+                    ref_text = ref
 
                 if closed or in_review:
                     self.add_pr(team, repo, owner, pr_title_final, body, branch, done_at, closed, pr_milestone)
@@ -377,8 +379,7 @@ class Generator:
                         follow_day = done_at + timedelta(days=rng.randint(1, 3))
                         if follow_day <= NOW:
                             follow_title = f"Add tests for {pr_title[0].lower()}{pr_title[1:]}"
-                            ref_line = body.splitlines()[-1]
-                            self.add_pr(team, repo, owner, follow_title, f"Follow-up.\n\n{ref_line.replace('Closes', 'Refs').replace('Fixes', 'Refs').replace('Resolves', 'Refs')}",
+                            self.add_pr(team, repo, owner, follow_title, f"Follow-up.\n\nRefs {ref_text}",
                                         f"{owner}/{slug(follow_title)}", follow_day, True, pr_milestone)
 
         # Chores and unplanned work: real repos are never 100% milestone-linked.

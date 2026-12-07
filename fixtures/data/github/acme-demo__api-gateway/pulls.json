@@ -161,7 +161,7 @@
  {
   "number": 4,
   "title": "Add tests for roll production node pools to Kubernetes 1.31",
-  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "body": "Follow-up.\n\nRefs PLAT-124",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/api-gateway/pull/4",
   "user": {

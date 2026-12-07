@@ -260,7 +260,7 @@
  {
   "number": 13,
   "title": "Add tests for prefetch order thumbnails for offline use",
-  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "body": "Follow-up.\n\nRefs MOB-137",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/mobile-app/pull/13",
   "user": {

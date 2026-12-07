@@ -172,7 +172,7 @@
  {
   "number": 22,
   "title": "Add tests for integrate experiment assignment SDK",
-  "body": "Follow-up.\n\nTesting: unit + staging.",
+  "body": "Follow-up.\n\nRefs GRW-129",
   "state": "closed",
   "html_url": "https://github.com/acme-demo/growth-web/pull/22",
   "user": {

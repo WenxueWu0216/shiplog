@@ -178,7 +178,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         team_or_404(session, req.team)
         if req.week.weekday() != 0:
             raise HTTPException(422, "week must be a Monday (ISO week start)")
-        row = summarize_week(session, make_llm(settings), req.team, req.week, req.judge)
+        row = summarize_week(session, make_llm(settings), req.team, req.week, req.judge or settings.verify_judge)
         return summary_payload(row)
 
     @app.get("/api/eval")

@@ -36,6 +36,7 @@ def main(argv: list[str] | None = None) -> int:
     p_serve.add_argument("--port", type=int, default=8000)
     args = parser.parse_args(argv)
     settings = get_settings()
+    judge = getattr(args, "judge", False) or settings.verify_judge
 
     if args.command == "serve":
         import uvicorn
@@ -56,17 +57,17 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(sync(session, settings)))
     elif args.command == "summarize":
         if args.team and args.week:
-            row = summarize_week(session, make_llm(settings), args.team, args.week, args.judge)
+            row = summarize_week(session, make_llm(settings), args.team, args.week, judge)
             for s in row.sentences:
                 keys = ", ".join(c["key"] for c in s["citations"])
                 print(f"- {s['text']} [{keys}] ({s['verification']['status']})")
         else:
-            rows = summarize_all(session, settings, use_judge=args.judge)
+            rows = summarize_all(session, settings, use_judge=judge)
             print(f"{len(rows)} summaries, {sum(r.backed for r in rows)}/{sum(r.total for r in rows)} sentences backed")
     elif args.command == "eval":
         from shiplog.evaluation.run import run_evaluation, write_results
 
-        result = run_evaluation(session, settings, reports=args.reports, use_judge=args.judge,
+        result = run_evaluation(session, settings, reports=args.reports, use_judge=judge,
                                 labeled_path=ROOT / "eval" / "labeled_sentences.json")
         json_path, md_path = write_results(result, args.out)
         print(f"Backed: {result['backed_sentences']}/{result['sentences']} = {result['backed_share_pct']}% "

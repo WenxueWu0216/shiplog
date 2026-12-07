@@ -47,5 +47,5 @@ def summarize_all(session: Session, settings: Settings, weeks: list[date] | None
     rows = []
     for team in session.scalars(select(db.Team).order_by(db.Team.key)):
         for week in weeks:
-            rows.append(summarize_week(session, llm, team.key, week, use_judge))
+            rows.append(summarize_week(session, llm, team.key, week, use_judge or settings.verify_judge))
     return rows

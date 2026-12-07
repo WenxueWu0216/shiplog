@@ -28,6 +28,7 @@ class Settings:
     jira_base_url: str = field(default_factory=lambda: _env("JIRA_BASE_URL"))
     jira_email: str = field(default_factory=lambda: _env("JIRA_EMAIL"))
     jira_api_token: str = field(default_factory=lambda: _env("JIRA_API_TOKEN"))
+    verify_judge: bool = field(default_factory=lambda: _env("SHIPLOG_VERIFY_JUDGE", "0") == "1")
     auto_seed: bool = field(default_factory=lambda: _env("SHIPLOG_AUTO_SEED", "0") == "1")
 
 

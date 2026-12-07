@@ -155,3 +155,41 @@ def test_empty_week_skips_the_llm(loaded_session):
     row = summarize_week(loaded_session, inner, "payments", date(2025, 1, 6))
     assert inner.calls == 0
     assert row.total == 0 and row.event_count == 0
+
+
+def _judge_inputs():
+    from shiplog.summarize.events import SourceEvent
+    from shiplog.verify import verify_summary
+
+    events = [SourceEvent("a#1", "pr", "merged", "Add refund retries", "https://x/1", WEEK, "mchen")]
+    sentences = [{"text": "Merged “Add refund retries”.", "sources": ["a#1"]},
+                 {"text": "Great week.", "sources": []}]
+    return events, sentences, verify_summary(sentences, events)
+
+
+def test_judge_can_only_demote_rule_approved_sentences():
+    from shiplog.verify.judge import judge
+
+    events, sentences, checks = _judge_inputs()
+
+    class Rejecting:
+        model = "judge"
+        prompts = []
+
+        def complete(self, system, prompt, schema, max_tokens=2000):
+            self.prompts.append(prompt)
+            return LLMResponse(text='{"verdicts": [{"supported": false, "reason": "adds impact"}]}', model=self.model)
+
+    llm = Rejecting()
+    out = judge(llm, sentences, events, checks)
+    assert [c.status for c in out] == ["unsupported", "no_source"]
+    assert out[0].reasons == ["judge: adds impact"]
+    # Only the rule-approved sentence and its cited source go to the judge.
+    assert "S1:" in llm.prompts[0] and "S2:" not in llm.prompts[0] and "[a#1]" in llm.prompts[0]
+
+
+def test_mock_judge_keeps_rule_verdicts():
+    from shiplog.verify.judge import judge
+
+    events, sentences, checks = _judge_inputs()
+    assert [c.status for c in judge(MockLLM(), sentences, events, checks)] == ["supported", "no_source"]
